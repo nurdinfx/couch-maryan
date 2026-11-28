@@ -3649,6 +3649,22 @@
       "graded_by": null,
       "graded_at": null,
       "is_grades_released": 1
+    },
+    {
+      "id": 42,
+      "assignment_id": 9,
+      "user_id": 13,
+      "submission_text": "",
+      "file_url": "[{\"url\":\"/uploads/submissions/1795872295185_20261127_164343.jpg\",\"name\":\"20261127_164343.jpg\",\"size\":2579501,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1795872296440_20261127_164238.jpg\",\"name\":\"20261127_164238.jpg\",\"size\":3538360,\"type\":\"image/jpeg\"}]",
+      "file_name": "2 files attached",
+      "file_size_bytes": 6117861,
+      "status": "submitted",
+      "submitted_at": "2026-11-28 13:24:56",
+      "grade": null,
+      "feedback": null,
+      "graded_by": null,
+      "graded_at": null,
+      "is_grades_released": 1
     }
   ],
   "quizzes": [
@@ -9502,6 +9518,14 @@
       "details": "Submitted assignment ASSIGNEMENT INFECTIOUS DISEASE (Late: true)",
       "ip_address": "102.223.190.52, 172.71.146.254, 10.24.36.215",
       "created_at": "2026-11-28 13:24:36"
+    },
+    {
+      "id": 152,
+      "user_id": 13,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment UNDERSTANDING IgM § IgG (Late: false)",
+      "ip_address": "102.223.190.52, 172.71.147.73, 10.29.164.4",
+      "created_at": "2026-11-28 13:24:56"
     }
   ],
   "system_settings": [
