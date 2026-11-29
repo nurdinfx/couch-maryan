@@ -2331,24 +2331,6 @@
       "created_at": "2026-11-08 08:34:53"
     },
     {
-      "id": 52,
-      "module_id": 17,
-      "course_id": 11,
-      "title": "ESSENTIAL NEWBORN CARE 2",
-      "content_type": "document",
-      "description": "",
-      "content_body": "",
-      "video_url": null,
-      "video_duration_seconds": 0,
-      "file_url": "/uploads/documents/1795330671641_ENC_2.pdf",
-      "file_name": "ENC 2.pdf",
-      "file_size_bytes": 20047977,
-      "is_required_for_completion": 1,
-      "sort_order": 3,
-      "is_published": 1,
-      "created_at": "2026-11-22 06:57:57"
-    },
-    {
       "id": 53,
       "module_id": 17,
       "course_id": 11,
@@ -3094,17 +3076,6 @@
       "last_accessed_at": "2026-11-22 08:13:39"
     },
     {
-      "id": 135,
-      "user_id": 64,
-      "lesson_id": 52,
-      "course_id": 11,
-      "is_completed": 1,
-      "video_watched_seconds": 0,
-      "video_watch_percentage": 0,
-      "completed_at": "2026-11-23 13:32:43",
-      "last_accessed_at": "2026-11-23 13:32:43"
-    },
-    {
       "id": 136,
       "user_id": 64,
       "lesson_id": 53,
@@ -3114,17 +3085,6 @@
       "video_watch_percentage": 0,
       "completed_at": "2026-11-23 13:32:52",
       "last_accessed_at": "2026-11-23 13:32:52"
-    },
-    {
-      "id": 137,
-      "user_id": 60,
-      "lesson_id": 52,
-      "course_id": 11,
-      "is_completed": 1,
-      "video_watched_seconds": 0,
-      "video_watch_percentage": 0,
-      "completed_at": "2026-11-23 13:47:31",
-      "last_accessed_at": "2026-11-23 13:47:37"
     },
     {
       "id": 138,
@@ -9610,6 +9570,14 @@
       "details": "User sumaya.abdi@student.edu logged in",
       "ip_address": "102.220.41.224, 172.71.147.237, 10.29.241.137",
       "created_at": "2026-11-29 09:12:36"
+    },
+    {
+      "id": 156,
+      "user_id": 18,
+      "action": "LESSON_DELETED",
+      "details": "Deleted lesson #52",
+      "ip_address": "102.223.190.40, 172.71.147.80, 10.29.164.4",
+      "created_at": "2026-11-29 09:13:33"
     }
   ],
   "system_settings": [
