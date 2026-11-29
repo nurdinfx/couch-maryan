@@ -9591,6 +9591,14 @@
       "details": "Created lesson CLINICAL CASE-CORRECTION in course 11",
       "ip_address": "102.223.190.40, 172.71.146.254, 10.29.241.137",
       "created_at": "2026-11-29 09:12:06"
+    },
+    {
+      "id": 155,
+      "user_id": 78,
+      "action": "USER_LOGIN",
+      "details": "User sumaya.abdi@student.edu logged in",
+      "ip_address": "102.220.41.224, 172.71.147.237, 10.29.241.137",
+      "created_at": "2026-11-29 09:12:36"
     }
   ],
   "system_settings": [
