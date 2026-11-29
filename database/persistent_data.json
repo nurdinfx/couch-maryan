@@ -1138,6 +1138,23 @@
       "faculty": "Health Science",
       "is_admin": 0,
       "password_plain": "Nadira345"
+    },
+    {
+      "id": 78,
+      "email": "sumaya.abdi@student.edu",
+      "password_hash": "$2b$10$70D0aGdRD4JokzKFG3AWrOJSe/sOg4/FIRZk/bWUyKFf.3TE9ynm.",
+      "full_name": "Sumaya abdulqadir",
+      "role": "student",
+      "avatar_url": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80",
+      "student_id_number": "BMW25",
+      "department": "Guray Sicid Learning Platform",
+      "bio": null,
+      "created_at": "2026-11-29 09:09:51",
+      "is_active": 1,
+      "academic_year": "Year 2",
+      "faculty": "Health Science",
+      "is_admin": 0,
+      "password_plain": "Sumaya1234"
     }
   ],
   "courses": [
@@ -1580,6 +1597,12 @@
       "user_id": 77,
       "course_id": 9,
       "enrolled_at": "2026-11-28 08:56:19"
+    },
+    {
+      "id": 139,
+      "user_id": 78,
+      "course_id": 11,
+      "enrolled_at": "2026-11-29 09:09:51"
     }
   ],
   "modules": [
@@ -9534,6 +9557,14 @@
       "details": "Submitted assignment UNDERSTANDING IgM § IgG (Late: false)",
       "ip_address": "102.223.190.52, 172.71.147.73, 10.29.164.4",
       "created_at": "2026-11-28 13:24:56"
+    },
+    {
+      "id": 153,
+      "user_id": 18,
+      "action": "STUDENT_ACCOUNT_CREATED",
+      "details": "Admin/Prof created student Sumaya abdulqadir  (Sumaya.abdi@student.edu, Year 2)",
+      "ip_address": "102.223.190.55, 162.158.28.160, 10.29.241.137",
+      "created_at": "2026-11-29 09:09:51"
     }
   ],
   "system_settings": [
