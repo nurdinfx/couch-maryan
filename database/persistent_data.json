@@ -3235,6 +3235,17 @@
       "video_watch_percentage": 0,
       "completed_at": "2026-11-29 09:12:55",
       "last_accessed_at": "2026-11-29 09:12:55"
+    },
+    {
+      "id": 150,
+      "user_id": 78,
+      "lesson_id": 51,
+      "course_id": 11,
+      "is_completed": 1,
+      "video_watched_seconds": 0,
+      "video_watch_percentage": 0,
+      "completed_at": "2026-11-29 09:18:04",
+      "last_accessed_at": "2026-11-29 09:18:04"
     }
   ],
   "assignments": [
@@ -7377,6 +7388,13 @@
       "user_id": 48,
       "course_id": 9,
       "awarded_at": "2026-11-28 08:53:06"
+    },
+    {
+      "id": 154,
+      "badge_id": 1,
+      "user_id": 78,
+      "course_id": 11,
+      "awarded_at": "2026-11-29 09:18:04"
     }
   ],
   "certificates": [
