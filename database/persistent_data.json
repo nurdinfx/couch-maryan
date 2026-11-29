@@ -3279,6 +3279,17 @@
       "video_watch_percentage": 0,
       "completed_at": "2026-11-29 09:27:32",
       "last_accessed_at": "2026-11-29 09:27:32"
+    },
+    {
+      "id": 154,
+      "user_id": 58,
+      "lesson_id": 56,
+      "course_id": 11,
+      "is_completed": 1,
+      "video_watched_seconds": 0,
+      "video_watch_percentage": 0,
+      "completed_at": "2026-11-29 09:27:40",
+      "last_accessed_at": "2026-11-29 09:27:40"
     }
   ],
   "assignments": [
