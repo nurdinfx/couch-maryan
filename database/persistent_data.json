@@ -411,7 +411,7 @@
     {
       "id": 34,
       "email": "luul@student.edu",
-      "password_hash": "$2b$10$0yxNa0bKrNlYpLCweJ8nhuBNIPdir2yfifsSGi2vItO/VJqO37d0O",
+      "password_hash": "$2b$10$Dh8ezM1BXiRxiN0cg8wGG.CzdpF4tTvQhj7PkPHrT.WILcuELdizu",
       "full_name": "Luul Abdinasir",
       "role": "student",
       "avatar_url": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80",
@@ -9935,6 +9935,14 @@
       "details": "User kawsar@student.edu logged in",
       "ip_address": "102.128.131.215, 172.71.147.109, 10.24.43.27",
       "created_at": "2026-12-02 10:39:33"
+    },
+    {
+      "id": 177,
+      "user_id": 34,
+      "action": "USER_LOGIN",
+      "details": "User luul@student.edu logged in",
+      "ip_address": "102.223.191.189, 172.71.146.200, 10.24.43.27",
+      "created_at": "2026-12-02 11:56:25"
     }
   ],
   "system_settings": [
