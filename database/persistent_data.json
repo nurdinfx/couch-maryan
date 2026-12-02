@@ -3384,6 +3384,22 @@
       "weight_percentage": 20,
       "created_at": "2026-11-24 08:29:43",
       "start_date": "2026-11-24T11:13"
+    },
+    {
+      "id": 10,
+      "course_id": 10,
+      "module_id": null,
+      "title": "CASE STUDY BEFORE EXAM",
+      "instructions": "EXCERCICES TO HELP YOU",
+      "attachment_url": "/uploads/documents/1796213220491_Case_clinical_excercices_before_exal.pdf",
+      "attachment_name": "Case clinical excercices before exal.pdf",
+      "due_date": "2026-12-03T15:06",
+      "allow_late": 1,
+      "submission_type": "both",
+      "max_score": 100,
+      "weight_percentage": 20,
+      "created_at": "2026-12-02 12:07:00",
+      "start_date": "2026-12-02T15:06"
     }
   ],
   "assignment_submissions": [
@@ -8901,6 +8917,236 @@
       "link": "#/certificates",
       "is_read": 0,
       "created_at": "2026-11-29 09:27:48"
+    },
+    {
+      "id": 162,
+      "user_id": 28,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 163,
+      "user_id": 29,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 164,
+      "user_id": 30,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 165,
+      "user_id": 31,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 166,
+      "user_id": 32,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 167,
+      "user_id": 34,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 168,
+      "user_id": 35,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 169,
+      "user_id": 36,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 170,
+      "user_id": 37,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 171,
+      "user_id": 38,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 172,
+      "user_id": 39,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 173,
+      "user_id": 40,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 174,
+      "user_id": 41,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 175,
+      "user_id": 42,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 176,
+      "user_id": 43,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 177,
+      "user_id": 66,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 178,
+      "user_id": 70,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 179,
+      "user_id": 71,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 180,
+      "user_id": 72,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 181,
+      "user_id": 73,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 182,
+      "user_id": 74,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 183,
+      "user_id": 75,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 184,
+      "user_id": 76,
+      "title": "New Assignment Published",
+      "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
+      "type": "info",
+      "link": "#/course/10/assignment/10",
+      "is_read": 0,
+      "created_at": "2026-12-02 12:07:00"
     }
   ],
   "audit_logs": [
@@ -9959,6 +10205,14 @@
       "details": "User hawa@student.edu logged in",
       "ip_address": "102.128.131.202, 172.71.147.103, 10.28.153.94",
       "created_at": "2026-12-02 12:04:40"
+    },
+    {
+      "id": 180,
+      "user_id": 18,
+      "action": "ASSIGNMENT_CREATED",
+      "details": "Created assignment CASE STUDY BEFORE EXAM  in course 10",
+      "ip_address": "102.128.132.7, 172.71.146.107, 10.28.20.72",
+      "created_at": "2026-12-02 12:07:00"
     }
   ],
   "system_settings": [
