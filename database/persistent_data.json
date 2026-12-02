@@ -3438,6 +3438,22 @@
       "weight_percentage": 20,
       "created_at": "2026-12-02 12:07:00",
       "start_date": "2026-12-02T15:06"
+    },
+    {
+      "id": 11,
+      "course_id": 9,
+      "module_id": null,
+      "title": "preparation for exam",
+      "instructions": "PREPARE YOURSELF FOR THE EXAM",
+      "attachment_url": "/uploads/documents/1796221733773_Preparation_for_exam_.pdf",
+      "attachment_name": "Preparation for exam .pdf",
+      "due_date": "2026-12-09T16:30",
+      "allow_late": 1,
+      "submission_type": "both",
+      "max_score": 100,
+      "weight_percentage": 20,
+      "created_at": "2026-12-02 14:28:53",
+      "start_date": "2026-12-02T16:30"
     }
   ],
   "assignment_submissions": [
@@ -9199,6 +9215,216 @@
       "link": "#/course/10/assignment/10",
       "is_read": 0,
       "created_at": "2026-12-02 12:07:00"
+    },
+    {
+      "id": 185,
+      "user_id": 19,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 186,
+      "user_id": 20,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 187,
+      "user_id": 21,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 188,
+      "user_id": 23,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 189,
+      "user_id": 24,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 190,
+      "user_id": 25,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 191,
+      "user_id": 26,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 192,
+      "user_id": 27,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 193,
+      "user_id": 44,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 194,
+      "user_id": 45,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 195,
+      "user_id": 46,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 196,
+      "user_id": 47,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 197,
+      "user_id": 48,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 198,
+      "user_id": 49,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 199,
+      "user_id": 50,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 200,
+      "user_id": 51,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 201,
+      "user_id": 52,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 202,
+      "user_id": 53,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 203,
+      "user_id": 54,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 204,
+      "user_id": 55,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 205,
+      "user_id": 77,
+      "title": "New Assignment Published",
+      "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
+      "type": "info",
+      "link": "#/course/9/assignment/11",
+      "is_read": 0,
+      "created_at": "2026-12-02 14:28:53"
     }
   ],
   "audit_logs": [
@@ -10369,6 +10595,14 @@
       "details": "User sabah@student.edu logged in",
       "ip_address": "102.223.191.150, 172.71.147.80, 10.28.153.94",
       "created_at": "2026-12-02 14:17:47"
+    },
+    {
+      "id": 194,
+      "user_id": 18,
+      "action": "ASSIGNMENT_CREATED",
+      "details": "Created assignment preparation for exam  in course 9",
+      "ip_address": "102.223.191.150, 162.158.23.120, 10.28.153.94",
+      "created_at": "2026-12-02 14:28:53"
     }
   ],
   "system_settings": [
