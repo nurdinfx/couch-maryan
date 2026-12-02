@@ -10343,6 +10343,14 @@
       "details": "User maryan@guraysicid.edu logged in",
       "ip_address": "102.128.132.10, 172.71.146.19, 10.24.43.27",
       "created_at": "2026-12-02 13:55:07"
+    },
+    {
+      "id": 190,
+      "user_id": 71,
+      "action": "USER_LOGIN",
+      "details": "User fuad@student.edu logged in",
+      "ip_address": "102.220.41.203, 172.71.146.201, 10.24.43.27",
+      "created_at": "2026-12-02 14:02:12"
     }
   ],
   "system_settings": [
