@@ -1377,12 +1377,6 @@
       "enrolled_at": "2026-11-05T09:07:16.000Z"
     },
     {
-      "id": 93,
-      "user_id": 43,
-      "course_id": 10,
-      "enrolled_at": "2026-11-05T09:10:16.000Z"
-    },
-    {
       "id": 97,
       "user_id": 44,
       "course_id": 9,
@@ -1603,6 +1597,12 @@
       "user_id": 78,
       "course_id": 11,
       "enrolled_at": "2026-11-29 09:09:51"
+    },
+    {
+      "id": 140,
+      "user_id": 43,
+      "course_id": 10,
+      "enrolled_at": "2026-12-02 14:15:17"
     }
   ],
   "modules": [
