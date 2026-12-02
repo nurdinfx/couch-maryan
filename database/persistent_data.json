@@ -10335,6 +10335,14 @@
       "details": "User zeynab@student.edu logged in",
       "ip_address": "102.223.191.218, 172.71.146.200, 10.28.153.94",
       "created_at": "2026-12-02 13:30:30"
+    },
+    {
+      "id": 189,
+      "user_id": 18,
+      "action": "USER_LOGIN",
+      "details": "User maryan@guraysicid.edu logged in",
+      "ip_address": "102.128.132.10, 172.71.146.19, 10.24.43.27",
+      "created_at": "2026-12-02 13:55:07"
     }
   ],
   "system_settings": [
