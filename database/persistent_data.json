@@ -3447,13 +3447,13 @@
       "instructions": "PREPARE YOURSELF FOR THE EXAM",
       "attachment_url": "/uploads/documents/1796221733773_Preparation_for_exam_.pdf",
       "attachment_name": "Preparation for exam .pdf",
-      "due_date": "2026-12-09T16:30",
+      "due_date": "2027-01-01T17:12",
       "allow_late": 1,
       "submission_type": "both",
       "max_score": 100,
       "weight_percentage": 20,
       "created_at": "2026-12-02 14:28:53",
-      "start_date": "2026-12-02T16:30"
+      "start_date": "2026-12-02T17:12"
     }
   ],
   "assignment_submissions": [
