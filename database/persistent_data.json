@@ -10659,6 +10659,14 @@
       "details": "User halima@student.edu logged in",
       "ip_address": "102.223.191.138, 172.71.146.170, 10.28.153.94",
       "created_at": "2026-12-02 16:12:23"
+    },
+    {
+      "id": 202,
+      "user_id": 56,
+      "action": "USER_LOGIN",
+      "details": "User hinda@student.edu logged in",
+      "ip_address": "102.223.190.52, 172.71.146.43, 10.28.153.94",
+      "created_at": "2026-12-02 17:53:30"
     }
   ],
   "system_settings": [
