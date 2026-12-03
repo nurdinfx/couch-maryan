@@ -10820,6 +10820,14 @@
       "details": "User shukri@student.edu logged in",
       "ip_address": "102.223.190.36, 172.71.147.220, 10.24.43.27",
       "created_at": "2026-12-03 08:59:18"
+    },
+    {
+      "id": 209,
+      "user_id": 47,
+      "action": "USER_LOGIN",
+      "details": "User aisha@student.edu logged in",
+      "ip_address": "102.220.41.250, 172.71.146.200, 10.24.43.27",
+      "created_at": "2026-12-03 08:59:59"
     }
   ],
   "system_settings": [
