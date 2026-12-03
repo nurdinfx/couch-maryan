@@ -3986,6 +3986,22 @@
       "graded_by": null,
       "graded_at": null,
       "is_grades_released": 1
+    },
+    {
+      "id": 46,
+      "assignment_id": 11,
+      "user_id": 23,
+      "submission_text": "",
+      "file_url": "/uploads/submissions/1796290023209_Amina_Hassan_Case_Study_Afnaan_Mohmed_Abdlle.pdf",
+      "file_name": "Amina_Hassan_Case_Study_Afnaan_Mohmed_Abdlle.pdf",
+      "file_size_bytes": 43366,
+      "status": "submitted",
+      "submitted_at": "2026-12-03 09:27:03",
+      "grade": null,
+      "feedback": null,
+      "graded_by": null,
+      "graded_at": null,
+      "is_grades_released": 1
     }
   ],
   "quizzes": [
@@ -10908,6 +10924,14 @@
       "details": "User afnan@student.edu logged in",
       "ip_address": "102.220.41.213, 172.71.147.71, 10.28.20.72",
       "created_at": "2026-12-03 09:26:15"
+    },
+    {
+      "id": 220,
+      "user_id": 23,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment preparation for exam (Late: false)",
+      "ip_address": "102.220.41.213, 172.71.146.150, 10.28.20.72",
+      "created_at": "2026-12-03 09:27:03"
     }
   ],
   "system_settings": [
