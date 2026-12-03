@@ -3416,6 +3416,17 @@
       "video_watch_percentage": 0,
       "completed_at": "2026-12-02 17:56:14",
       "last_accessed_at": "2026-12-02 17:56:14"
+    },
+    {
+      "id": 167,
+      "user_id": 56,
+      "lesson_id": 57,
+      "course_id": 11,
+      "is_completed": 1,
+      "video_watched_seconds": 0,
+      "video_watch_percentage": 0,
+      "completed_at": "2026-12-03 08:53:53",
+      "last_accessed_at": "2026-12-03 08:53:53"
     }
   ],
   "assignments": [
@@ -7673,6 +7684,13 @@
       "user_id": 56,
       "course_id": 11,
       "awarded_at": "2026-12-02 17:53:47"
+    },
+    {
+      "id": 171,
+      "badge_id": 5,
+      "user_id": 56,
+      "course_id": 11,
+      "awarded_at": "2026-12-03 08:53:53"
     }
   ],
   "certificates": [
@@ -7739,6 +7757,14 @@
       "course_id": 11,
       "final_grade": 95,
       "issued_at": "2026-11-29 09:27:48"
+    },
+    {
+      "id": 14,
+      "uuid": "CERT-2026-FACULTY-B934933F",
+      "user_id": 56,
+      "course_id": 11,
+      "final_grade": 95,
+      "issued_at": "2026-12-03 08:53:53"
     }
   ],
   "announcements": [],
@@ -9476,6 +9502,16 @@
       "link": "#/course/9/assignment/11",
       "is_read": 0,
       "created_at": "2026-12-02 14:28:53"
+    },
+    {
+      "id": 206,
+      "user_id": 56,
+      "title": "Congratulations! Course Completed",
+      "message": "You have completed all requirements and earned your official Faculty Certificate.",
+      "type": "badge",
+      "link": "#/certificates",
+      "is_read": 0,
+      "created_at": "2026-12-03 08:53:53"
     }
   ],
   "audit_logs": [
