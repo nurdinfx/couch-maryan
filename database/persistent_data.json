@@ -4051,6 +4051,22 @@
       "graded_by": null,
       "graded_at": null,
       "is_grades_released": 1
+    },
+    {
+      "id": 48,
+      "assignment_id": 11,
+      "user_id": 52,
+      "submission_text": "",
+      "file_url": "/uploads/submissions/1796306250343_Afnaan____.pdf",
+      "file_name": "Afnaan â.pdf",
+      "file_size_bytes": 21454737,
+      "status": "submitted",
+      "submitted_at": "2026-12-03 13:57:31",
+      "grade": null,
+      "feedback": null,
+      "graded_by": null,
+      "graded_at": null,
+      "is_grades_released": 1
     }
   ],
   "quizzes": [
@@ -11053,6 +11069,14 @@
       "details": "Submitted assignment preparation for exam (Late: false)",
       "ip_address": "102.220.41.215, 172.68.128.173, 10.24.43.27",
       "created_at": "2026-12-03 13:47:06"
+    },
+    {
+      "id": 230,
+      "user_id": 52,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment preparation for exam (Late: false)",
+      "ip_address": "102.223.191.206, 172.71.147.113, 10.28.153.94",
+      "created_at": "2026-12-03 13:57:32"
     }
   ],
   "system_settings": [
