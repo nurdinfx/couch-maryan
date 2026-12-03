@@ -4094,6 +4094,22 @@
       "graded_by": null,
       "graded_at": null,
       "is_grades_released": 1
+    },
+    {
+      "id": 50,
+      "assignment_id": 11,
+      "user_id": 21,
+      "submission_text": "",
+      "file_url": "[{\"url\":\"/uploads/submissions/1796325376710_IMG_5695.jpeg\",\"name\":\"IMG_5695.jpeg\",\"size\":511043,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796325377338_IMG_5696.jpeg\",\"name\":\"IMG_5696.jpeg\",\"size\":594012,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796325377439_IMG_5697.jpeg\",\"name\":\"IMG_5697.jpeg\",\"size\":480450,\"type\":\"image/jpeg\"}]",
+      "file_name": "3 files attached",
+      "file_size_bytes": 1585505,
+      "status": "submitted",
+      "submitted_at": "2026-12-03 19:16:17",
+      "grade": null,
+      "feedback": null,
+      "graded_by": null,
+      "graded_at": null,
+      "is_grades_released": 1
     }
   ],
   "quizzes": [
@@ -11183,6 +11199,14 @@
       "details": "User sabrin@student.edu logged in",
       "ip_address": "102.220.41.247, 172.71.147.237, 10.24.43.27",
       "created_at": "2026-12-03 18:49:16"
+    },
+    {
+      "id": 240,
+      "user_id": 21,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment preparation for exam (Late: false)",
+      "ip_address": "102.223.191.157, 172.71.147.53, 10.28.153.94",
+      "created_at": "2026-12-03 19:16:17"
     }
   ],
   "system_settings": [
