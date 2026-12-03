@@ -11127,6 +11127,14 @@
       "details": "User hodan@student.edu logged in",
       "ip_address": "102.223.191.187, 172.70.108.65, 10.28.20.72",
       "created_at": "2026-12-03 16:09:08"
+    },
+    {
+      "id": 235,
+      "user_id": 45,
+      "action": "USER_LOGIN",
+      "details": "User halima@student.edu logged in",
+      "ip_address": "102.223.191.138, 172.71.147.53, 10.28.153.94",
+      "created_at": "2026-12-03 16:09:46"
     }
   ],
   "system_settings": [
