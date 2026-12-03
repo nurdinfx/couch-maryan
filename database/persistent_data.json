@@ -10836,6 +10836,14 @@
       "details": "User najah@guraysicid.edu logged in",
       "ip_address": "102.128.131.206, 172.68.128.172, 10.28.20.72",
       "created_at": "2026-12-03 09:00:28"
+    },
+    {
+      "id": 211,
+      "user_id": 64,
+      "action": "USER_LOGIN",
+      "details": "User iqro2@student.edu logged in",
+      "ip_address": "102.220.41.204, 172.71.147.237, 10.28.20.72",
+      "created_at": "2026-12-03 09:01:16"
     }
   ],
   "system_settings": [
