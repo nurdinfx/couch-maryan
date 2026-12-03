@@ -4078,6 +4078,22 @@
       "graded_by": null,
       "graded_at": null,
       "is_grades_released": 1
+    },
+    {
+      "id": 49,
+      "assignment_id": 11,
+      "user_id": 27,
+      "submission_text": "",
+      "file_url": "[{\"url\":\"/uploads/submissions/1796316644436_20261203_194508.jpg\",\"name\":\"20261203_194508.jpg\",\"size\":1850185,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796316645392_20261203_194606.jpg\",\"name\":\"20261203_194606.jpg\",\"size\":1866440,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796316645707_20261203_194755.jpg\",\"name\":\"20261203_194755.jpg\",\"size\":1920433,\"type\":\"image/jpeg\"}]",
+      "file_name": "3 files attached",
+      "file_size_bytes": 5637058,
+      "status": "submitted",
+      "submitted_at": "2026-12-03 16:50:46",
+      "grade": null,
+      "feedback": null,
+      "graded_by": null,
+      "graded_at": null,
+      "is_grades_released": 1
     }
   ],
   "quizzes": [
@@ -11143,6 +11159,14 @@
       "details": "User xalima@student.edu logged in",
       "ip_address": "102.223.191.154, 172.71.146.25, 10.28.153.94",
       "created_at": "2026-12-03 16:15:45"
+    },
+    {
+      "id": 237,
+      "user_id": 27,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment preparation for exam (Late: false)",
+      "ip_address": "102.223.191.166, 162.158.23.120, 10.28.153.94",
+      "created_at": "2026-12-03 16:50:46"
     }
   ],
   "system_settings": [
