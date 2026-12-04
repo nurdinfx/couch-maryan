@@ -1,4 +1,10 @@
 {
+  "_meta": {
+    "system": "Guray Sicid Learning Platform",
+    "version": "3.0.0",
+    "exported_at": "2026-12-04T16:04:52.282Z",
+    "exported_by": "admin@faculty.edu"
+  },
   "users": [
     {
       "id": 1,
