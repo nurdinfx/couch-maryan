@@ -173,7 +173,7 @@
     {
       "id": 20,
       "email": "hodan@student.edu",
-      "password_hash": "$2b$10$XNJ7TvOO9VOiaWOWbxbyUu13WpAOVnKqZzd1HR2lCYU38DsF55iqa",
+      "password_hash": "$2b$10$fQeA0lvZwf5U.DtbXabcMuCRdUCRCc1gzTanvOadqhGudOXPmRFkO",
       "full_name": "Hodan abdicasis",
       "role": "student",
       "avatar_url": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80",
@@ -615,7 +615,7 @@
     {
       "id": 46,
       "email": "xalima@student.edu",
-      "password_hash": "$2b$10$eAuggqf90vPCVwoi6rx0kua9hsAOkuYOMQMVrpNglo.SKruGbbtcO",
+      "password_hash": "$2b$10$15JH79lOLvqfLnh57bNsS.yWhC25vmBnAxJn08PR5jpbKpZGx5Uny",
       "full_name": "Xalima",
       "role": "student",
       "avatar_url": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80",
@@ -1662,15 +1662,15 @@
       "id": 11,
       "module_id": 10,
       "course_id": 9,
-      "title": "FLIPCHART THEORY",
+      "title": "FLIPCHART: LESSON THEORY",
       "content_type": "document",
       "description": "",
       "content_body": "",
       "video_url": "/uploads/videos/1793791278346_Provider_guide_.pdf",
       "video_duration_seconds": 0,
-      "file_url": "/uploads/documents/1796382994071_FLIPCHART.pdf",
+      "file_url": "/uploads/documents/1795844037130_FLIPCHART.pdf",
       "file_name": "FLIPCHART.pdf",
-      "file_size_bytes": 18964270,
+      "file_size_bytes": 11513362,
       "is_required_for_completion": 1,
       "sort_order": 1,
       "is_published": 1,
@@ -1680,15 +1680,15 @@
       "id": 12,
       "module_id": 10,
       "course_id": 9,
-      "title": "PROVIDER GUIDE ",
+      "title": "PROVIDER GUIDE  USE FOR TRAININGS",
       "content_type": "document",
       "description": "",
       "content_body": "",
       "video_url": null,
       "video_duration_seconds": 0,
-      "file_url": "/uploads/documents/1796382572979_Provider_guide_.pdf",
-      "file_name": "Provider guide .pdf",
-      "file_size_bytes": 22287361,
+      "file_url": "/uploads/documents/1795844009790_PROVIDER_GUIDE_TRAINING_.pdf",
+      "file_name": "PROVIDER GUIDE TRAINING .pdf",
+      "file_size_bytes": 5527418,
       "is_required_for_completion": 1,
       "sort_order": 2,
       "is_published": 1,
@@ -2046,13 +2046,49 @@
       "content_body": "",
       "video_url": null,
       "video_duration_seconds": 0,
-      "file_url": "/uploads/documents/1796382331882_Action_ECLB.pdf",
-      "file_name": "Action ECLB.pdf",
-      "file_size_bytes": 493471,
+      "file_url": "/uploads/documents/1795844076381_ACTION_PLAN_PPH.pdf",
+      "file_name": "ACTION PLAN PPH.pdf",
+      "file_size_bytes": 2349885,
       "is_required_for_completion": 1,
       "sort_order": 3,
       "is_published": 1,
       "created_at": "2026-11-04T12:48:24.000Z"
+    },
+    {
+      "id": 37,
+      "module_id": 10,
+      "course_id": 9,
+      "title": "Welcome mother",
+      "content_type": "video",
+      "description": "",
+      "content_body": "",
+      "video_url": "https://vimeo.com/659995378?fl=pl&fe=ti",
+      "video_duration_seconds": 0,
+      "file_url": null,
+      "file_name": null,
+      "file_size_bytes": 0,
+      "is_required_for_completion": 1,
+      "sort_order": 4,
+      "is_published": 1,
+      "created_at": "2026-11-04T19:40:52.000Z"
+    },
+    {
+      "id": 38,
+      "module_id": 10,
+      "course_id": 9,
+      "title": "Giving good care during labor",
+      "content_type": "video",
+      "description": "",
+      "content_body": "",
+      "video_url": "https://vimeo.com/695261364",
+      "video_duration_seconds": 0,
+      "file_url": null,
+      "file_name": null,
+      "file_size_bytes": 0,
+      "is_required_for_completion": 1,
+      "sort_order": 5,
+      "is_published": 1,
+      "created_at": "2026-11-04T19:41:50.000Z"
     },
     {
       "id": 39,
@@ -2414,6 +2450,17 @@
       "last_accessed_at": "2026-11-04T16:24:07.000Z"
     },
     {
+      "id": 77,
+      "user_id": 21,
+      "lesson_id": 37,
+      "course_id": 9,
+      "is_completed": 0,
+      "video_watched_seconds": 0,
+      "video_watch_percentage": 0,
+      "completed_at": null,
+      "last_accessed_at": "2026-11-05T07:10:58.000Z"
+    },
+    {
       "id": 78,
       "user_id": 30,
       "lesson_id": 39,
@@ -2498,8 +2545,8 @@
       "is_completed": 0,
       "video_watched_seconds": 0,
       "video_watch_percentage": 0,
-      "completed_at": "2026-12-04 04:43:06",
-      "last_accessed_at": "2026-12-04 04:43:19"
+      "completed_at": "2026-11-06T13:00:53.000Z",
+      "last_accessed_at": "2026-11-06T13:01:08.000Z"
     },
     {
       "id": 86,
@@ -3188,11 +3235,11 @@
       "user_id": 78,
       "lesson_id": 51,
       "course_id": 11,
-      "is_completed": 0,
+      "is_completed": 1,
       "video_watched_seconds": 0,
       "video_watch_percentage": 0,
       "completed_at": "2026-11-29 09:18:18",
-      "last_accessed_at": "2026-12-04 09:39:34"
+      "last_accessed_at": "2026-11-29 09:18:18"
     },
     {
       "id": 151,
@@ -3325,149 +3372,6 @@
       "video_watch_percentage": 0,
       "completed_at": "2026-12-02 13:46:23",
       "last_accessed_at": "2026-12-02 13:46:23"
-    },
-    {
-      "id": 163,
-      "user_id": 56,
-      "lesson_id": 50,
-      "course_id": 11,
-      "is_completed": 1,
-      "video_watched_seconds": 0,
-      "video_watch_percentage": 0,
-      "completed_at": "2026-12-02 17:53:47",
-      "last_accessed_at": "2026-12-02 17:53:47"
-    },
-    {
-      "id": 164,
-      "user_id": 56,
-      "lesson_id": 51,
-      "course_id": 11,
-      "is_completed": 1,
-      "video_watched_seconds": 0,
-      "video_watch_percentage": 0,
-      "completed_at": "2026-12-02 17:53:56",
-      "last_accessed_at": "2026-12-02 17:53:56"
-    },
-    {
-      "id": 165,
-      "user_id": 56,
-      "lesson_id": 53,
-      "course_id": 11,
-      "is_completed": 1,
-      "video_watched_seconds": 0,
-      "video_watch_percentage": 0,
-      "completed_at": "2026-12-02 17:54:00",
-      "last_accessed_at": "2026-12-02 17:54:00"
-    },
-    {
-      "id": 166,
-      "user_id": 56,
-      "lesson_id": 56,
-      "course_id": 11,
-      "is_completed": 1,
-      "video_watched_seconds": 0,
-      "video_watch_percentage": 0,
-      "completed_at": "2026-12-02 17:56:14",
-      "last_accessed_at": "2026-12-02 17:56:14"
-    },
-    {
-      "id": 167,
-      "user_id": 56,
-      "lesson_id": 57,
-      "course_id": 11,
-      "is_completed": 1,
-      "video_watched_seconds": 0,
-      "video_watch_percentage": 0,
-      "completed_at": "2026-12-03 08:53:53",
-      "last_accessed_at": "2026-12-03 08:53:53"
-    },
-    {
-      "id": 168,
-      "user_id": 15,
-      "lesson_id": 49,
-      "course_id": 8,
-      "is_completed": 1,
-      "video_watched_seconds": 0,
-      "video_watch_percentage": 0,
-      "completed_at": "2026-12-03 08:56:50",
-      "last_accessed_at": "2026-12-03 08:56:50"
-    },
-    {
-      "id": 169,
-      "user_id": 52,
-      "lesson_id": 18,
-      "course_id": 9,
-      "is_completed": 1,
-      "video_watched_seconds": 0,
-      "video_watch_percentage": 0,
-      "completed_at": "2026-12-03 12:51:41",
-      "last_accessed_at": "2026-12-03 12:51:41"
-    },
-    {
-      "id": 170,
-      "user_id": 67,
-      "lesson_id": 54,
-      "course_id": 8,
-      "is_completed": 1,
-      "video_watched_seconds": 0,
-      "video_watch_percentage": 0,
-      "completed_at": "2026-12-03 13:21:51",
-      "last_accessed_at": "2026-12-03 13:21:51"
-    },
-    {
-      "id": 171,
-      "user_id": 67,
-      "lesson_id": 55,
-      "course_id": 8,
-      "is_completed": 0,
-      "video_watched_seconds": 0,
-      "video_watch_percentage": 0,
-      "completed_at": "2026-12-03 13:12:25",
-      "last_accessed_at": "2026-12-03 13:12:27"
-    },
-    {
-      "id": 172,
-      "user_id": 55,
-      "lesson_id": 17,
-      "course_id": 9,
-      "is_completed": 0,
-      "video_watched_seconds": 0,
-      "video_watch_percentage": 0,
-      "completed_at": "2026-12-03 14:34:00",
-      "last_accessed_at": "2026-12-03 14:34:03"
-    },
-    {
-      "id": 173,
-      "user_id": 19,
-      "lesson_id": 17,
-      "course_id": 9,
-      "is_completed": 1,
-      "video_watched_seconds": 0,
-      "video_watch_percentage": 0,
-      "completed_at": "2026-12-04 14:39:44",
-      "last_accessed_at": "2026-12-04 14:39:44"
-    },
-    {
-      "id": 174,
-      "user_id": 19,
-      "lesson_id": 18,
-      "course_id": 9,
-      "is_completed": 1,
-      "video_watched_seconds": 0,
-      "video_watch_percentage": 0,
-      "completed_at": "2026-12-04 12:30:21",
-      "last_accessed_at": "2026-12-04 12:30:21"
-    },
-    {
-      "id": 175,
-      "user_id": 23,
-      "lesson_id": 11,
-      "course_id": 9,
-      "is_completed": 0,
-      "video_watched_seconds": 0,
-      "video_watch_percentage": 0,
-      "completed_at": "2026-12-04 14:31:32",
-      "last_accessed_at": "2026-12-04 14:31:37"
     }
   ],
   "assignments": [
@@ -4011,134 +3915,6 @@
       "file_size_bytes": 2372203,
       "status": "submitted",
       "submitted_at": "2026-11-30 19:48:04",
-      "grade": null,
-      "feedback": null,
-      "graded_by": null,
-      "graded_at": null,
-      "is_grades_released": 1
-    },
-    {
-      "id": 46,
-      "assignment_id": 11,
-      "user_id": 23,
-      "submission_text": "",
-      "file_url": "/uploads/submissions/1796290023209_Amina_Hassan_Case_Study_Afnaan_Mohmed_Abdlle.pdf",
-      "file_name": "Amina_Hassan_Case_Study_Afnaan_Mohmed_Abdlle.pdf",
-      "file_size_bytes": 43366,
-      "status": "submitted",
-      "submitted_at": "2026-12-03 09:27:03",
-      "grade": null,
-      "feedback": null,
-      "graded_by": null,
-      "graded_at": null,
-      "is_grades_released": 1
-    },
-    {
-      "id": 47,
-      "assignment_id": 11,
-      "user_id": 77,
-      "submission_text": "",
-      "file_url": "[{\"url\":\"/uploads/submissions/1796305622500_image.jpg\",\"name\":\"image.jpg\",\"size\":2411471,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796305624024_image.jpg\",\"name\":\"image.jpg\",\"size\":2535532,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796305624618_image.jpg\",\"name\":\"image.jpg\",\"size\":2666804,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796305625261_image.jpg\",\"name\":\"image.jpg\",\"size\":2171760,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796305625771_image.jpg\",\"name\":\"image.jpg\",\"size\":2163644,\"type\":\"image/jpeg\"}]",
-      "file_name": "5 files attached",
-      "file_size_bytes": 11949211,
-      "status": "submitted",
-      "submitted_at": "2026-12-03 13:47:06",
-      "grade": null,
-      "feedback": null,
-      "graded_by": null,
-      "graded_at": null,
-      "is_grades_released": 1
-    },
-    {
-      "id": 48,
-      "assignment_id": 11,
-      "user_id": 52,
-      "submission_text": "",
-      "file_url": "/uploads/submissions/1796306250343_Afnaan____.pdf",
-      "file_name": "Afnaan â.pdf",
-      "file_size_bytes": 21454737,
-      "status": "submitted",
-      "submitted_at": "2026-12-03 13:57:31",
-      "grade": null,
-      "feedback": null,
-      "graded_by": null,
-      "graded_at": null,
-      "is_grades_released": 1
-    },
-    {
-      "id": 49,
-      "assignment_id": 11,
-      "user_id": 27,
-      "submission_text": "",
-      "file_url": "[{\"url\":\"/uploads/submissions/1796316644436_20261203_194508.jpg\",\"name\":\"20261203_194508.jpg\",\"size\":1850185,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796316645392_20261203_194606.jpg\",\"name\":\"20261203_194606.jpg\",\"size\":1866440,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796316645707_20261203_194755.jpg\",\"name\":\"20261203_194755.jpg\",\"size\":1920433,\"type\":\"image/jpeg\"}]",
-      "file_name": "3 files attached",
-      "file_size_bytes": 5637058,
-      "status": "submitted",
-      "submitted_at": "2026-12-03 16:50:46",
-      "grade": null,
-      "feedback": null,
-      "graded_by": null,
-      "graded_at": null,
-      "is_grades_released": 1
-    },
-    {
-      "id": 50,
-      "assignment_id": 11,
-      "user_id": 21,
-      "submission_text": "",
-      "file_url": "[{\"url\":\"/uploads/submissions/1796325376710_IMG_5695.jpeg\",\"name\":\"IMG_5695.jpeg\",\"size\":511043,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796325377338_IMG_5696.jpeg\",\"name\":\"IMG_5696.jpeg\",\"size\":594012,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796325377439_IMG_5697.jpeg\",\"name\":\"IMG_5697.jpeg\",\"size\":480450,\"type\":\"image/jpeg\"}]",
-      "file_name": "3 files attached",
-      "file_size_bytes": 1585505,
-      "status": "submitted",
-      "submitted_at": "2026-12-03 19:16:17",
-      "grade": null,
-      "feedback": null,
-      "graded_by": null,
-      "graded_at": null,
-      "is_grades_released": 1
-    },
-    {
-      "id": 51,
-      "assignment_id": 11,
-      "user_id": 55,
-      "submission_text": "",
-      "file_url": "[{\"url\":\"/uploads/submissions/1796380650084_20261204_131946.jpg\",\"name\":\"20261204_131946.jpg\",\"size\":2226646,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796380650908_20261204_133436.jpg\",\"name\":\"20261204_133436.jpg\",\"size\":2170146,\"type\":\"image/jpeg\"}]",
-      "file_name": "2 files attached",
-      "file_size_bytes": 4396792,
-      "status": "submitted",
-      "submitted_at": "2026-12-04 10:37:31",
-      "grade": null,
-      "feedback": null,
-      "graded_by": null,
-      "graded_at": null,
-      "is_grades_released": 1
-    },
-    {
-      "id": 52,
-      "assignment_id": 11,
-      "user_id": 45,
-      "submission_text": "",
-      "file_url": "/uploads/submissions/1796390415896_DOC-20261204-WA0004.docx",
-      "file_name": "DOC-20261204-WA0004.docx",
-      "file_size_bytes": 21013,
-      "status": "submitted",
-      "submitted_at": "2026-12-04 13:20:15",
-      "grade": null,
-      "feedback": null,
-      "graded_by": null,
-      "graded_at": null,
-      "is_grades_released": 1
-    },
-    {
-      "id": 53,
-      "assignment_id": 11,
-      "user_id": 26,
-      "submission_text": "",
-      "file_url": "[{\"url\":\"/uploads/submissions/1796392787193_IMG_7223.jpeg\",\"name\":\"IMG_7223.jpeg\",\"size\":2674694,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796392788447_IMG_7224.jpeg\",\"name\":\"IMG_7224.jpeg\",\"size\":3407516,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796392788799_IMG_7222.jpeg\",\"name\":\"IMG_7222.jpeg\",\"size\":2716410,\"type\":\"image/jpeg\"}]",
-      "file_name": "3 files attached",
-      "file_size_bytes": 8798620,
-      "status": "submitted",
-      "submitted_at": "2026-12-04 13:59:48",
       "grade": null,
       "feedback": null,
       "graded_by": null,
@@ -7846,41 +7622,6 @@
       "user_id": 42,
       "course_id": 8,
       "awarded_at": "2026-12-02 13:45:02"
-    },
-    {
-      "id": 169,
-      "badge_id": 1,
-      "user_id": 56,
-      "course_id": 11,
-      "awarded_at": "2026-12-02 17:53:47"
-    },
-    {
-      "id": 171,
-      "badge_id": 5,
-      "user_id": 56,
-      "course_id": 11,
-      "awarded_at": "2026-12-03 08:53:53"
-    },
-    {
-      "id": 172,
-      "badge_id": 1,
-      "user_id": 15,
-      "course_id": 8,
-      "awarded_at": "2026-12-03 08:56:50"
-    },
-    {
-      "id": 173,
-      "badge_id": 1,
-      "user_id": 55,
-      "course_id": 9,
-      "awarded_at": "2026-12-03 14:34:00"
-    },
-    {
-      "id": 176,
-      "badge_id": 1,
-      "user_id": 23,
-      "course_id": 9,
-      "awarded_at": "2026-12-04 14:31:32"
     }
   ],
   "certificates": [
@@ -7947,14 +7688,6 @@
       "course_id": 11,
       "final_grade": 95,
       "issued_at": "2026-11-29 09:27:48"
-    },
-    {
-      "id": 14,
-      "uuid": "CERT-2026-FACULTY-B934933F",
-      "user_id": 56,
-      "course_id": 11,
-      "final_grade": 95,
-      "issued_at": "2026-12-03 08:53:53"
     }
   ],
   "announcements": [],
@@ -8510,7 +8243,7 @@
       "message": "Assignment \"CASE STUDY 1 : BEFORE TRAINING \" has been published. Due: 2026-11-13",
       "type": "info",
       "link": "#/course/9/assignment/7",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-11-10 07:16:08"
     },
     {
@@ -8600,7 +8333,7 @@
       "message": "Assignment \"CASE STUDY 1 : BEFORE TRAINING \" has been published. Due: 2026-11-13",
       "type": "info",
       "link": "#/course/9/assignment/7",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-11-10 07:16:08"
     },
     {
@@ -8930,7 +8663,7 @@
       "message": "Your submission for \"CASE STUDY 1 : BEFORE TRAINING\" has been graded: 0 / 100",
       "type": "grade",
       "link": "#/course/9/assignment/7",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-11-13 08:30:12"
     },
     {
@@ -9060,7 +8793,7 @@
       "message": "Your assignment \"CASE STUDY 1 : BEFORE TRAINING\" has been graded: 0 / 10",
       "type": "grade",
       "link": "#/course/9/assignment/7",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-11-14 15:34:02"
     },
     {
@@ -9070,7 +8803,7 @@
       "message": "Your assignment \"CASE STUDY 1 : BEFORE TRAINING\" has been graded: 0 / 10",
       "type": "grade",
       "link": "#/course/9/assignment/7",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-11-14 15:34:19"
     },
     {
@@ -9110,7 +8843,7 @@
       "message": "Your submission for \"CASE STUDY 1 : BEFORE TRAINING\" has been graded: 5 / 10",
       "type": "grade",
       "link": "#/course/9/assignment/7",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-11-14 15:36:28"
     },
     {
@@ -9130,7 +8863,7 @@
       "message": "Your submission for \"CASE STUDY 1 : BEFORE TRAINING\" has been graded: 5 / 10",
       "type": "grade",
       "link": "#/course/9/assignment/7",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-11-14 15:40:04"
     },
     {
@@ -9200,7 +8933,7 @@
       "message": "Assignment \"UNDERSTANDING IgM § IgG\" has been published. Due: 2026-11-30T23:59",
       "type": "info",
       "link": "#/course/8/assignment/9",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-11-24 08:29:43"
     },
     {
@@ -9370,7 +9103,7 @@
       "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
       "type": "info",
       "link": "#/course/10/assignment/10",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-12-02 12:07:00"
     },
     {
@@ -9500,7 +9233,7 @@
       "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
       "type": "info",
       "link": "#/course/9/assignment/11",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-12-02 14:28:53"
     },
     {
@@ -9510,7 +9243,7 @@
       "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
       "type": "info",
       "link": "#/course/9/assignment/11",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-12-02 14:28:53"
     },
     {
@@ -9560,7 +9293,7 @@
       "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
       "type": "info",
       "link": "#/course/9/assignment/11",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-12-02 14:28:53"
     },
     {
@@ -9600,7 +9333,7 @@
       "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
       "type": "info",
       "link": "#/course/9/assignment/11",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-12-02 14:28:53"
     },
     {
@@ -9620,7 +9353,7 @@
       "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
       "type": "info",
       "link": "#/course/9/assignment/11",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-12-02 14:28:53"
     },
     {
@@ -9630,7 +9363,7 @@
       "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
       "type": "info",
       "link": "#/course/9/assignment/11",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-12-02 14:28:53"
     },
     {
@@ -9650,7 +9383,7 @@
       "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
       "type": "info",
       "link": "#/course/9/assignment/11",
-      "is_read": 1,
+      "is_read": 0,
       "created_at": "2026-12-02 14:28:53"
     },
     {
@@ -9690,18 +9423,8 @@
       "message": "Assignment \"preparation for exam \" has been published. Due: 2026-12-09T16:30",
       "type": "info",
       "link": "#/course/9/assignment/11",
-      "is_read": 1,
-      "created_at": "2026-12-02 14:28:53"
-    },
-    {
-      "id": 206,
-      "user_id": 56,
-      "title": "Congratulations! Course Completed",
-      "message": "You have completed all requirements and earned your official Faculty Certificate.",
-      "type": "badge",
-      "link": "#/certificates",
       "is_read": 0,
-      "created_at": "2026-12-03 08:53:53"
+      "created_at": "2026-12-02 14:28:53"
     }
   ],
   "audit_logs": [
@@ -10930,460 +10653,12 @@
       "created_at": "2026-12-02 15:09:49"
     },
     {
-      "id": 201,
-      "user_id": 45,
-      "action": "USER_LOGIN",
-      "details": "User halima@student.edu logged in",
-      "ip_address": "102.223.191.138, 172.71.146.170, 10.28.153.94",
-      "created_at": "2026-12-02 16:12:23"
-    },
-    {
-      "id": 202,
-      "user_id": 56,
-      "action": "USER_LOGIN",
-      "details": "User hinda@student.edu logged in",
-      "ip_address": "102.223.190.52, 172.71.146.43, 10.28.153.94",
-      "created_at": "2026-12-02 17:53:30"
-    },
-    {
-      "id": 203,
-      "user_id": 18,
-      "action": "USER_LOGIN",
-      "details": "User maryan@guraysicid.edu logged in",
-      "ip_address": "102.128.132.10, 172.68.128.173, 10.28.20.72",
-      "created_at": "2026-12-03 05:04:10"
-    },
-    {
-      "id": 204,
-      "user_id": 18,
-      "action": "USER_LOGIN",
-      "details": "User maryan@guraysicid.edu logged in",
-      "ip_address": "102.128.132.7, 172.71.147.76, 10.24.43.27",
-      "created_at": "2026-12-03 08:52:44"
-    },
-    {
-      "id": 205,
-      "user_id": 19,
-      "action": "USER_LOGIN",
-      "details": "User hafsa.mohamoud@student.edu logged in",
-      "ip_address": "102.128.132.5, 172.71.146.249, 10.24.43.27",
-      "created_at": "2026-12-03 08:53:09"
-    },
-    {
-      "id": 206,
+      "id": 259,
       "user_id": 22,
-      "action": "USER_LOGIN",
-      "details": "User admin@faculty.edu logged in",
-      "ip_address": "102.128.132.10, 172.68.128.172, 10.28.20.72",
-      "created_at": "2026-12-03 08:53:33"
-    },
-    {
-      "id": 207,
-      "user_id": 21,
-      "action": "USER_LOGIN",
-      "details": "User asma@student.edu logged in",
-      "ip_address": "102.223.191.157, 172.71.146.151, 10.28.20.72",
-      "created_at": "2026-12-03 08:55:24"
-    },
-    {
-      "id": 208,
-      "user_id": 27,
-      "action": "USER_LOGIN",
-      "details": "User shukri@student.edu logged in",
-      "ip_address": "102.223.190.36, 172.71.147.220, 10.24.43.27",
-      "created_at": "2026-12-03 08:59:18"
-    },
-    {
-      "id": 209,
-      "user_id": 47,
-      "action": "USER_LOGIN",
-      "details": "User aisha@student.edu logged in",
-      "ip_address": "102.220.41.250, 172.71.146.200, 10.24.43.27",
-      "created_at": "2026-12-03 08:59:59"
-    },
-    {
-      "id": 210,
-      "user_id": 67,
-      "action": "USER_LOGIN",
-      "details": "User najah@guraysicid.edu logged in",
-      "ip_address": "102.128.131.206, 172.68.128.172, 10.28.20.72",
-      "created_at": "2026-12-03 09:00:28"
-    },
-    {
-      "id": 211,
-      "user_id": 64,
-      "action": "USER_LOGIN",
-      "details": "User iqro2@student.edu logged in",
-      "ip_address": "102.220.41.204, 172.71.147.237, 10.28.20.72",
-      "created_at": "2026-12-03 09:01:16"
-    },
-    {
-      "id": 212,
-      "user_id": 40,
-      "action": "USER_LOGIN",
-      "details": "User zaytun@student.edu logged in",
-      "ip_address": "102.220.41.207, 172.71.147.24, 10.24.43.27",
-      "created_at": "2026-12-03 09:02:58"
-    },
-    {
-      "id": 213,
-      "user_id": 49,
-      "action": "USER_LOGIN",
-      "details": "User amina@student.edu logged in",
-      "ip_address": "102.223.190.49, 172.71.147.109, 10.28.20.72",
-      "created_at": "2026-12-03 09:06:16"
-    },
-    {
-      "id": 214,
-      "user_id": 8,
-      "action": "USER_LOGIN",
-      "details": "User ridwan.student@guraysicid.edu logged in",
-      "ip_address": "102.223.191.179, 162.159.124.34, 10.28.153.94",
-      "created_at": "2026-12-03 09:07:38"
-    },
-    {
-      "id": 215,
-      "user_id": 52,
-      "action": "USER_LOGIN",
-      "details": "User afnaan@student.edu logged in",
-      "ip_address": "102.223.191.206, 172.71.147.24, 10.24.43.27",
-      "created_at": "2026-12-03 09:11:57"
-    },
-    {
-      "id": 216,
-      "user_id": 77,
-      "action": "USER_LOGIN",
-      "details": "User nadira.bashir@student.edu logged in",
-      "ip_address": "102.220.41.215, 172.71.147.219, 10.28.20.72",
-      "created_at": "2026-12-03 09:15:30"
-    },
-    {
-      "id": 217,
-      "user_id": 20,
-      "action": "USER_LOGIN",
-      "details": "User hodan@student.edu logged in",
-      "ip_address": "102.223.191.187, 172.71.147.71, 10.24.43.27",
-      "created_at": "2026-12-03 09:21:23"
-    },
-    {
-      "id": 218,
-      "user_id": 24,
-      "action": "USER_LOGIN",
-      "details": "User hawa@student.edu logged in",
-      "ip_address": "102.128.131.201, 172.71.146.182, 10.28.20.72",
-      "created_at": "2026-12-03 09:25:07"
-    },
-    {
-      "id": 219,
-      "user_id": 23,
-      "action": "USER_LOGIN",
-      "details": "User afnan@student.edu logged in",
-      "ip_address": "102.220.41.213, 172.71.147.71, 10.28.20.72",
-      "created_at": "2026-12-03 09:26:15"
-    },
-    {
-      "id": 220,
-      "user_id": 23,
-      "action": "ASSIGNMENT_SUBMITTED",
-      "details": "Submitted assignment preparation for exam (Late: false)",
-      "ip_address": "102.220.41.213, 172.71.146.150, 10.28.20.72",
-      "created_at": "2026-12-03 09:27:03"
-    },
-    {
-      "id": 221,
-      "user_id": 26,
-      "action": "USER_LOGIN",
-      "details": "User fatima@student.edu logged in",
-      "ip_address": "102.223.190.7, 172.71.146.46, 10.28.153.94",
-      "created_at": "2026-12-03 09:28:15"
-    },
-    {
-      "id": 222,
-      "user_id": 74,
-      "action": "USER_LOGIN",
-      "details": "User asia.mohamud@student.edu logged in",
-      "ip_address": "102.220.41.248, 172.71.147.113, 10.24.43.27",
-      "created_at": "2026-12-03 09:44:49"
-    },
-    {
-      "id": 223,
-      "user_id": 25,
-      "action": "USER_LOGIN",
-      "details": "User umayma@student.edu logged in",
-      "ip_address": "102.128.132.9, 172.71.147.54, 10.28.20.72",
-      "created_at": "2026-12-03 10:53:31"
-    },
-    {
-      "id": 224,
-      "user_id": 25,
-      "action": "USER_LOGIN",
-      "details": "User umayma@student.edu logged in",
-      "ip_address": "102.128.132.9, 172.71.147.24, 10.28.153.94",
-      "created_at": "2026-12-03 10:56:50"
-    },
-    {
-      "id": 225,
-      "user_id": 70,
-      "action": "USER_LOGIN",
-      "details": "User sundus.abdi@student.edu logged in",
-      "ip_address": "102.223.190.52, 162.158.28.160, 10.24.43.27",
-      "created_at": "2026-12-03 11:39:58"
-    },
-    {
-      "id": 226,
-      "user_id": 77,
-      "action": "USER_LOGIN",
-      "details": "User nadira.bashir@student.edu logged in",
-      "ip_address": "102.220.41.215, 172.68.128.173, 10.28.20.72",
-      "created_at": "2026-12-03 11:46:43"
-    },
-    {
-      "id": 227,
-      "user_id": 58,
-      "action": "USER_LOGIN",
-      "details": "User nimco@student.edu logged in",
-      "ip_address": "102.128.131.176, 172.71.146.210, 10.28.153.94",
-      "created_at": "2026-12-03 12:13:37"
-    },
-    {
-      "id": 228,
-      "user_id": 77,
-      "action": "USER_LOGIN",
-      "details": "User nadira.bashir@student.edu logged in",
-      "ip_address": "102.220.41.215, 172.71.146.158, 10.28.20.72",
-      "created_at": "2026-12-03 13:12:32"
-    },
-    {
-      "id": 229,
-      "user_id": 77,
-      "action": "ASSIGNMENT_SUBMITTED",
-      "details": "Submitted assignment preparation for exam (Late: false)",
-      "ip_address": "102.220.41.215, 172.68.128.173, 10.24.43.27",
-      "created_at": "2026-12-03 13:47:06"
-    },
-    {
-      "id": 230,
-      "user_id": 52,
-      "action": "ASSIGNMENT_SUBMITTED",
-      "details": "Submitted assignment preparation for exam (Late: false)",
-      "ip_address": "102.223.191.206, 172.71.147.113, 10.28.153.94",
-      "created_at": "2026-12-03 13:57:32"
-    },
-    {
-      "id": 231,
-      "user_id": 20,
-      "action": "USER_LOGIN",
-      "details": "User hodan@student.edu logged in",
-      "ip_address": "102.223.191.187, 172.70.108.65, 10.28.20.72",
-      "created_at": "2026-12-03 14:06:44"
-    },
-    {
-      "id": 232,
-      "user_id": 55,
-      "action": "USER_LOGIN",
-      "details": "User hafsa.yasin@student.edu logged in",
-      "ip_address": "102.223.190.10, 172.71.147.23, 10.28.153.94",
-      "created_at": "2026-12-03 14:26:02"
-    },
-    {
-      "id": 233,
-      "user_id": 20,
-      "action": "USER_LOGIN",
-      "details": "User hodan@student.edu logged in",
-      "ip_address": "102.223.191.187, 172.70.108.65, 10.28.20.72",
-      "created_at": "2026-12-03 16:08:19"
-    },
-    {
-      "id": 234,
-      "user_id": 20,
-      "action": "USER_LOGIN",
-      "details": "User hodan@student.edu logged in",
-      "ip_address": "102.223.191.187, 172.70.108.65, 10.28.20.72",
-      "created_at": "2026-12-03 16:09:08"
-    },
-    {
-      "id": 235,
-      "user_id": 45,
-      "action": "USER_LOGIN",
-      "details": "User halima@student.edu logged in",
-      "ip_address": "102.223.191.138, 172.71.147.53, 10.28.153.94",
-      "created_at": "2026-12-03 16:09:46"
-    },
-    {
-      "id": 236,
-      "user_id": 46,
-      "action": "USER_LOGIN",
-      "details": "User xalima@student.edu logged in",
-      "ip_address": "102.223.191.154, 172.71.146.25, 10.28.153.94",
-      "created_at": "2026-12-03 16:15:45"
-    },
-    {
-      "id": 237,
-      "user_id": 27,
-      "action": "ASSIGNMENT_SUBMITTED",
-      "details": "Submitted assignment preparation for exam (Late: false)",
-      "ip_address": "102.223.191.166, 162.158.23.120, 10.28.153.94",
-      "created_at": "2026-12-03 16:50:46"
-    },
-    {
-      "id": 238,
-      "user_id": 21,
-      "action": "USER_LOGIN",
-      "details": "User asma@student.edu logged in",
-      "ip_address": "102.223.191.157, 172.71.146.150, 10.28.153.94",
-      "created_at": "2026-12-03 17:10:46"
-    },
-    {
-      "id": 239,
-      "user_id": 32,
-      "action": "USER_LOGIN",
-      "details": "User sabrin@student.edu logged in",
-      "ip_address": "102.220.41.247, 172.71.147.237, 10.24.43.27",
-      "created_at": "2026-12-03 18:49:16"
-    },
-    {
-      "id": 240,
-      "user_id": 21,
-      "action": "ASSIGNMENT_SUBMITTED",
-      "details": "Submitted assignment preparation for exam (Late: false)",
-      "ip_address": "102.223.191.157, 172.71.147.53, 10.28.153.94",
-      "created_at": "2026-12-03 19:16:17"
-    },
-    {
-      "id": 241,
-      "user_id": 27,
-      "action": "USER_LOGIN",
-      "details": "User shukri@student.edu logged in",
-      "ip_address": "102.223.191.204, 172.71.150.222, 10.28.242.133",
-      "created_at": "2026-12-04 08:43:15"
-    },
-    {
-      "id": 242,
-      "user_id": 77,
-      "action": "USER_LOGIN",
-      "details": "User nadira.bashir@student.edu logged in",
-      "ip_address": "102.220.41.199, 172.71.146.161, 10.26.240.184",
-      "created_at": "2026-12-04 09:07:46"
-    },
-    {
-      "id": 243,
-      "user_id": 78,
-      "action": "USER_LOGIN",
-      "details": "User sumaya.abdi@student.edu logged in",
-      "ip_address": "102.128.131.214, 172.71.147.75, 10.28.242.133",
-      "created_at": "2026-12-04 09:38:42"
-    },
-    {
-      "id": 244,
-      "user_id": 20,
-      "action": "USER_LOGIN",
-      "details": "User hodan@student.edu logged in",
-      "ip_address": "102.223.191.187, 172.71.147.24, 10.28.242.133",
-      "created_at": "2026-12-04 09:51:42"
-    },
-    {
-      "id": 245,
-      "user_id": 55,
-      "action": "ASSIGNMENT_SUBMITTED",
-      "details": "Submitted assignment preparation for exam (Late: false)",
-      "ip_address": "102.220.41.240, 172.71.146.223, 10.27.5.132",
-      "created_at": "2026-12-04 10:37:31"
-    },
-    {
-      "id": 246,
-      "user_id": 50,
-      "action": "USER_LOGIN",
-      "details": "User salmo@student.edu logged in",
-      "ip_address": "102.128.132.7, 172.71.146.163, 10.26.240.184",
-      "created_at": "2026-12-04 10:38:08"
-    },
-    {
-      "id": 247,
-      "user_id": 50,
-      "action": "USER_LOGIN",
-      "details": "User salmo@student.edu logged in",
-      "ip_address": "102.223.190.19, 172.71.146.225, 10.26.240.184",
-      "created_at": "2026-12-04 10:42:55"
-    },
-    {
-      "id": 248,
-      "user_id": 50,
-      "action": "USER_LOGIN",
-      "details": "User salmo@student.edu logged in",
-      "ip_address": "102.223.190.19, 162.158.28.160, 10.28.242.133",
-      "created_at": "2026-12-04 10:47:00"
-    },
-    {
-      "id": 249,
-      "user_id": 18,
-      "action": "LESSON_DELETED",
-      "details": "Deleted lesson #38",
-      "ip_address": "102.128.132.7, 172.71.146.170, 10.26.240.184",
-      "created_at": "2026-12-04 11:09:51"
-    },
-    {
-      "id": 250,
-      "user_id": 18,
-      "action": "LESSON_DELETED",
-      "details": "Deleted lesson #37",
-      "ip_address": "102.128.132.7, 172.71.146.210, 10.26.240.184",
-      "created_at": "2026-12-04 11:09:57"
-    },
-    {
-      "id": 251,
-      "user_id": 77,
-      "action": "USER_LOGIN",
-      "details": "User nadira.bashir@student.edu logged in",
-      "ip_address": "102.220.41.199, 172.71.146.225, 10.28.242.133",
-      "created_at": "2026-12-04 11:25:19"
-    },
-    {
-      "id": 252,
-      "user_id": 18,
-      "action": "USER_LOGIN",
-      "details": "User maryan@guraysicid.edu logged in",
-      "ip_address": "102.128.132.7, 172.71.146.216, 10.26.240.184",
-      "created_at": "2026-12-04 12:36:39"
-    },
-    {
-      "id": 253,
-      "user_id": 22,
-      "action": "USER_LOGIN",
-      "details": "User admin@faculty.edu logged in",
-      "ip_address": "102.223.191.232, 172.71.147.59, 10.27.5.132",
-      "created_at": "2026-12-04 12:43:51"
-    },
-    {
-      "id": 254,
-      "user_id": 24,
-      "action": "USER_LOGIN",
-      "details": "User hawa@student.edu logged in",
-      "ip_address": "102.128.131.172, 172.71.147.173, 10.27.5.132",
-      "created_at": "2026-12-04 13:03:04"
-    },
-    {
-      "id": 255,
-      "user_id": 45,
-      "action": "ASSIGNMENT_SUBMITTED",
-      "details": "Submitted assignment preparation for exam (Late: false)",
-      "ip_address": "102.223.191.206, 172.71.147.234, 10.28.242.133",
-      "created_at": "2026-12-04 13:20:15"
-    },
-    {
-      "id": 256,
-      "user_id": 26,
-      "action": "ASSIGNMENT_SUBMITTED",
-      "details": "Submitted assignment preparation for exam (Late: false)",
-      "ip_address": "102.223.190.63, 172.71.147.97, 10.26.240.184",
-      "created_at": "2026-12-04 13:59:49"
-    },
-    {
-      "id": 258,
-      "user_id": 22,
-      "action": "DATABASE_RESTORE_PERSISTENT",
-      "details": "Restored platform data from official persistent_data.json / GitHub",
-      "ip_address": "102.223.191.232, 172.71.146.213, 10.27.5.132",
-      "created_at": "2026-12-04 16:05:07"
+      "action": "DATABASE_RESTORE_DB_FILE",
+      "details": "Restored platform data from uploaded SQLite file: guray_sicid_lms_backup_2026-12-02.db",
+      "ip_address": "102.223.191.232, 172.70.108.65, 10.28.242.133",
+      "created_at": "2026-12-04 16:06:00"
     }
   ],
   "system_settings": [
