@@ -4110,6 +4110,22 @@
       "graded_by": null,
       "graded_at": null,
       "is_grades_released": 1
+    },
+    {
+      "id": 51,
+      "assignment_id": 11,
+      "user_id": 55,
+      "submission_text": "",
+      "file_url": "[{\"url\":\"/uploads/submissions/1796380650084_20261204_131946.jpg\",\"name\":\"20261204_131946.jpg\",\"size\":2226646,\"type\":\"image/jpeg\"},{\"url\":\"/uploads/submissions/1796380650908_20261204_133436.jpg\",\"name\":\"20261204_133436.jpg\",\"size\":2170146,\"type\":\"image/jpeg\"}]",
+      "file_name": "2 files attached",
+      "file_size_bytes": 4396792,
+      "status": "submitted",
+      "submitted_at": "2026-12-04 10:37:31",
+      "grade": null,
+      "feedback": null,
+      "graded_by": null,
+      "graded_at": null,
+      "is_grades_released": 1
     }
   ],
   "quizzes": [
@@ -11239,6 +11255,14 @@
       "details": "User hodan@student.edu logged in",
       "ip_address": "102.223.191.187, 172.71.147.24, 10.28.242.133",
       "created_at": "2026-12-04 09:51:42"
+    },
+    {
+      "id": 245,
+      "user_id": 55,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment preparation for exam (Late: false)",
+      "ip_address": "102.220.41.240, 172.71.146.223, 10.27.5.132",
+      "created_at": "2026-12-04 10:37:31"
     }
   ],
   "system_settings": [
