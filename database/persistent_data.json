@@ -1,10 +1,4 @@
 {
-  "_meta": {
-    "system": "Guray Sicid Learning Platform",
-    "version": "3.0.0",
-    "exported_at": "2026-12-04T16:04:52.282Z",
-    "exported_by": "admin@faculty.edu"
-  },
   "users": [
     {
       "id": 1,
@@ -11382,6 +11376,14 @@
       "details": "Submitted assignment preparation for exam (Late: false)",
       "ip_address": "102.223.190.63, 172.71.147.97, 10.26.240.184",
       "created_at": "2026-12-04 13:59:49"
+    },
+    {
+      "id": 258,
+      "user_id": 22,
+      "action": "DATABASE_RESTORE_PERSISTENT",
+      "details": "Restored platform data from official persistent_data.json / GitHub",
+      "ip_address": "102.223.191.232, 172.71.146.213, 10.27.5.132",
+      "created_at": "2026-12-04 16:05:07"
     }
   ],
   "system_settings": [
