@@ -11223,6 +11223,14 @@
       "details": "User nadira.bashir@student.edu logged in",
       "ip_address": "102.220.41.199, 172.71.146.161, 10.26.240.184",
       "created_at": "2026-12-04 09:07:46"
+    },
+    {
+      "id": 243,
+      "user_id": 78,
+      "action": "USER_LOGIN",
+      "details": "User sumaya.abdi@student.edu logged in",
+      "ip_address": "102.128.131.214, 172.71.147.75, 10.28.242.133",
+      "created_at": "2026-12-04 09:38:42"
     }
   ],
   "system_settings": [
