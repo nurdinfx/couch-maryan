@@ -2413,24 +2413,6 @@
       "sort_order": 1,
       "is_published": 1,
       "created_at": "2026-11-29 09:15:37"
-    },
-    {
-      "id": 58,
-      "module_id": 10,
-      "course_id": 9,
-      "title": "wafdi",
-      "content_type": "document",
-      "description": "",
-      "content_body": "",
-      "video_url": null,
-      "video_duration_seconds": 0,
-      "file_url": "/uploads/documents/1796451965559_1796447800654_Normal_Pregnancy_Adaptations_14_Slides__3___1_.pdf",
-      "file_name": "1796447800654_Normal_Pregnancy_Adaptations_14_Slides__3_ (1).pdf",
-      "file_size_bytes": 1037206,
-      "is_required_for_completion": 1,
-      "sort_order": 9,
-      "is_published": 1,
-      "created_at": "2026-12-05 06:26:07"
     }
   ],
   "lesson_progress": [
@@ -11059,6 +11041,14 @@
       "details": "User hawa@student.edu logged in",
       "ip_address": "102.128.131.182, 172.71.146.77, 10.26.240.184",
       "created_at": "2026-12-05 08:27:09"
+    },
+    {
+      "id": 277,
+      "user_id": 18,
+      "action": "LESSON_DELETED",
+      "details": "Deleted lesson #58",
+      "ip_address": "102.223.190.41, 162.158.28.160, 10.26.240.184",
+      "created_at": "2026-12-05 08:49:14"
     }
   ],
   "system_settings": [
