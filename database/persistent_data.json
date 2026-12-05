@@ -10747,6 +10747,14 @@
       "details": "User nadira.bashir@student.edu logged in",
       "ip_address": "102.220.41.215, 172.71.146.33, 10.28.242.133",
       "created_at": "2026-12-05 03:46:10"
+    },
+    {
+      "id": 266,
+      "user_id": 47,
+      "action": "USER_LOGIN",
+      "details": "User aisha@student.edu logged in",
+      "ip_address": "102.223.190.58, 172.71.150.40, 10.27.5.132",
+      "created_at": "2026-12-05 04:23:13"
     }
   ],
   "system_settings": [
