@@ -11187,6 +11187,14 @@
       "details": "User badria.student@guraysicid.edu logged in",
       "ip_address": "102.128.131.194, 172.68.22.232, 10.26.240.184",
       "created_at": "2026-12-08 08:01:02"
+    },
+    {
+      "id": 288,
+      "user_id": 41,
+      "action": "USER_LOGIN",
+      "details": "User najma@student.edu logged in",
+      "ip_address": "102.223.191.217, 172.68.23.197, 10.28.242.133",
+      "created_at": "2026-12-09 17:42:09"
     }
   ],
   "system_settings": [
