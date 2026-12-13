@@ -11219,6 +11219,14 @@
       "details": "User shukri@student.edu logged in",
       "ip_address": "102.220.41.205, 172.68.128.172, 10.29.140.218",
       "created_at": "2026-12-12 13:58:00"
+    },
+    {
+      "id": 292,
+      "user_id": 18,
+      "action": "USER_LOGIN",
+      "details": "User maryan@guraysicid.edu logged in",
+      "ip_address": "102.220.41.245, 172.68.22.90, 10.29.140.218",
+      "created_at": "2026-12-13 03:00:41"
     }
   ],
   "system_settings": [
