@@ -11283,6 +11283,14 @@
       "details": "User maryan@guraysicid.edu logged in",
       "ip_address": "102.223.191.159, 104.22.72.95, 10.29.111.133",
       "created_at": "2026-12-17 02:28:22"
+    },
+    {
+      "id": 300,
+      "user_id": 24,
+      "action": "USER_LOGIN",
+      "details": "User hawa@student.edu logged in",
+      "ip_address": "102.128.131.209, 172.71.151.79, 10.196.141.133",
+      "created_at": "2026-12-18 14:43:58"
     }
   ],
   "system_settings": [
