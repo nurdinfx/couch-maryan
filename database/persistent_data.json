@@ -4717,11 +4717,11 @@
       "user_id": 18,
       "attempt_number": 1,
       "started_at": "2026-11-12 05:52:29",
-      "submitted_at": "2026-12-21 07:38:52",
-      "score": 8,
+      "submitted_at": "2026-12-21 07:57:04",
+      "score": 4,
       "max_score": 10,
-      "percentage": 80,
-      "is_passed": 1,
+      "percentage": 40,
+      "is_passed": 0,
       "status": "completed",
       "feedback": "Attempt completed."
     },
@@ -7847,6 +7847,206 @@
     },
     {
       "id": 453,
+      "attempt_id": 49,
+      "question_id": 25,
+      "user_answer_json": "[\"b) Encourage the woman to push in the position of her choice when she has the urge to push.\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 454,
+      "attempt_id": 49,
+      "question_id": 16,
+      "user_answer_json": "[\"b)  Mrs. B. with cervix dilated 4 cms and painful contractions every 3 minutes\"]",
+      "awarded_points": 0,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "Incorrect selection"
+    },
+    {
+      "id": 455,
+      "attempt_id": 49,
+      "question_id": 17,
+      "user_answer_json": "[\"a) Take history, do a Quick check, conduct an abdominal examination, and conduct a vaginal examination .\"]",
+      "awarded_points": 0,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "Incorrect selection"
+    },
+    {
+      "id": 456,
+      "attempt_id": 49,
+      "question_id": 18,
+      "user_answer_json": "[\"b) Check for danger signs\"]",
+      "awarded_points": 0,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "Incorrect selection"
+    },
+    {
+      "id": 457,
+      "attempt_id": 49,
+      "question_id": 19,
+      "user_answer_json": "[\"Assess whether birth is very close\"]",
+      "awarded_points": 0,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "Incorrect selection"
+    },
+    {
+      "id": 458,
+      "attempt_id": 49,
+      "question_id": 20,
+      "user_answer_json": "[\"b) Measurement of fundal height\"]",
+      "awarded_points": 0,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "Incorrect selection"
+    },
+    {
+      "id": 459,
+      "attempt_id": 49,
+      "question_id": 21,
+      "user_answer_json": "[\"c) 27 June\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 460,
+      "attempt_id": 49,
+      "question_id": 22,
+      "user_answer_json": "[\"b)  Drying the baby\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 461,
+      "attempt_id": 49,
+      "question_id": 23,
+      "user_answer_json": "[\"b)  As soon as possible when the baby is ready within the first hour after birth\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 462,
+      "attempt_id": 49,
+      "question_id": 24,
+      "user_answer_json": "[\"a) Put a cool cloth on her head\",\"b) Begin antibiotics\"]",
+      "awarded_points": 0,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "Incorrect selection"
+    },
+    {
+      "id": 463,
+      "attempt_id": 49,
+      "question_id": 25,
+      "user_answer_json": "[\"b) Encourage the woman to push in the position of her choice when she has the urge to push.\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 464,
+      "attempt_id": 49,
+      "question_id": 16,
+      "user_answer_json": "[\"b)  Mrs. B. with cervix dilated 4 cms and painful contractions every 3 minutes\"]",
+      "awarded_points": 0,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "Incorrect selection"
+    },
+    {
+      "id": 465,
+      "attempt_id": 49,
+      "question_id": 17,
+      "user_answer_json": "[\"a) Take history, do a Quick check, conduct an abdominal examination, and conduct a vaginal examination .\"]",
+      "awarded_points": 0,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "Incorrect selection"
+    },
+    {
+      "id": 466,
+      "attempt_id": 49,
+      "question_id": 18,
+      "user_answer_json": "[\"b) Check for danger signs\"]",
+      "awarded_points": 0,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "Incorrect selection"
+    },
+    {
+      "id": 467,
+      "attempt_id": 49,
+      "question_id": 19,
+      "user_answer_json": "[\"Assess whether birth is very close\"]",
+      "awarded_points": 0,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "Incorrect selection"
+    },
+    {
+      "id": 468,
+      "attempt_id": 49,
+      "question_id": 20,
+      "user_answer_json": "[\"b) Measurement of fundal height\"]",
+      "awarded_points": 0,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "Incorrect selection"
+    },
+    {
+      "id": 469,
+      "attempt_id": 49,
+      "question_id": 21,
+      "user_answer_json": "[\"c) 27 June\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 470,
+      "attempt_id": 49,
+      "question_id": 22,
+      "user_answer_json": "[\"b)  Drying the baby\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 471,
+      "attempt_id": 49,
+      "question_id": 23,
+      "user_answer_json": "[\"b)  As soon as possible when the baby is ready within the first hour after birth\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 472,
+      "attempt_id": 49,
+      "question_id": 24,
+      "user_answer_json": "[\"a) Put a cool cloth on her head\",\"b) Begin antibiotics\"]",
+      "awarded_points": 0,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "Incorrect selection"
+    },
+    {
+      "id": 473,
       "attempt_id": 49,
       "question_id": 25,
       "user_answer_json": "[\"b) Encourage the woman to push in the position of her choice when she has the urge to push.\"]",
@@ -11862,6 +12062,22 @@
       "details": "Submitted attempt #1 for quiz Quizz practice: 8/10 (80%)",
       "ip_address": "102.220.41.241, 172.71.146.225, 10.197.122.5",
       "created_at": "2026-12-21 07:38:52"
+    },
+    {
+      "id": 316,
+      "user_id": 18,
+      "action": "QUIZ_SUBMITTED",
+      "details": "Submitted attempt #1 for quiz Quizz practice: 4/10 (40%)",
+      "ip_address": "102.220.41.241, 162.159.122.71, 10.197.49.133",
+      "created_at": "2026-12-21 07:57:04"
+    },
+    {
+      "id": 317,
+      "user_id": 18,
+      "action": "QUIZ_SUBMITTED",
+      "details": "Submitted attempt #1 for quiz Quizz practice: 4/10 (40%)",
+      "ip_address": "102.220.41.241, 162.159.122.70, 10.197.49.133",
+      "created_at": "2026-12-21 07:57:04"
     }
   ],
   "system_settings": [
