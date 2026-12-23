@@ -4419,6 +4419,22 @@
       "graded_by": null,
       "graded_at": null,
       "is_grades_released": 1
+    },
+    {
+      "id": 59,
+      "assignment_id": 10,
+      "user_id": 66,
+      "submission_text": "",
+      "file_url": "/uploads/submissions/1798051488347_Skin-to-Skin_Contact_and_Breastfeeding_11_slides.pdf",
+      "file_name": "Skin-to-Skin Contact and Breastfeeding 11 slides.pdf",
+      "file_size_bytes": 776167,
+      "status": "submitted",
+      "submitted_at": "2026-12-23 18:44:50",
+      "grade": null,
+      "feedback": null,
+      "graded_by": null,
+      "graded_at": null,
+      "is_grades_released": 1
     }
   ],
   "quizzes": [
@@ -13229,6 +13245,14 @@
       "details": "User safia@student.edu logged in",
       "ip_address": "102.220.41.210, 172.68.234.145, 10.196.165.133",
       "created_at": "2026-12-23 18:33:13"
+    },
+    {
+      "id": 374,
+      "user_id": 66,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment CASE STUDY BEFORE EXAM (Late: true)",
+      "ip_address": "102.220.41.210, 172.70.108.64, 10.196.165.133",
+      "created_at": "2026-12-23 18:44:50"
     }
   ],
   "system_settings": [
