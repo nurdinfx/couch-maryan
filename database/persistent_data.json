@@ -13293,6 +13293,14 @@
       "details": "Submitted assignment Assignment the importance of breastfeeding & skin to skin (Late: false)",
       "ip_address": "102.220.41.194, 172.68.234.144, 10.193.83.133",
       "created_at": "2026-12-23 19:03:04"
+    },
+    {
+      "id": 378,
+      "user_id": 71,
+      "action": "USER_LOGIN",
+      "details": "User fuad@student.edu logged in",
+      "ip_address": "102.128.131.191, 172.71.146.180, 10.197.211.5",
+      "created_at": "2026-12-23 19:15:39"
     }
   ],
   "system_settings": [
