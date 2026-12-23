@@ -11001,7 +11001,7 @@
       "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
       "type": "info",
       "link": "#/course/10/assignment/12",
-      "is_read": 0,
+      "is_read": 1,
       "created_at": "2026-12-23 06:25:47"
     },
     {
@@ -13221,6 +13221,14 @@
       "details": "User safia@student.edu logged in",
       "ip_address": "102.220.41.210, 172.68.234.144, 10.196.165.133",
       "created_at": "2026-12-23 18:29:54"
+    },
+    {
+      "id": 373,
+      "user_id": 66,
+      "action": "USER_LOGIN",
+      "details": "User safia@student.edu logged in",
+      "ip_address": "102.220.41.210, 172.68.234.145, 10.196.165.133",
+      "created_at": "2026-12-23 18:33:13"
     }
   ],
   "system_settings": [
