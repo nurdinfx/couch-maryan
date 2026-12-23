@@ -10593,7 +10593,7 @@
       "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
       "type": "info",
       "link": "#/course/10/assignment/10",
-      "is_read": 0,
+      "is_read": 1,
       "created_at": "2026-12-02 12:07:00"
     },
     {
@@ -11053,7 +11053,7 @@
       "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
       "type": "info",
       "link": "#/course/10/assignment/12",
-      "is_read": 0,
+      "is_read": 1,
       "created_at": "2026-12-23 06:25:47"
     },
     {
@@ -13301,6 +13301,14 @@
       "details": "User fuad@student.edu logged in",
       "ip_address": "102.128.131.191, 172.71.146.180, 10.197.211.5",
       "created_at": "2026-12-23 19:15:39"
+    },
+    {
+      "id": 379,
+      "user_id": 70,
+      "action": "USER_LOGIN",
+      "details": "User sundus.abdi@student.edu logged in",
+      "ip_address": "102.223.190.19, 172.71.147.103, 10.197.211.5",
+      "created_at": "2026-12-23 19:19:10"
     }
   ],
   "system_settings": [
