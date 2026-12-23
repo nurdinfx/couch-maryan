@@ -13357,6 +13357,14 @@
       "details": "Submitted assignment CASE STUDY BEFORE EXAM (Late: true)",
       "ip_address": "102.220.41.210, 172.71.146.181, 10.197.211.5",
       "created_at": "2026-12-23 19:54:45"
+    },
+    {
+      "id": 384,
+      "user_id": 66,
+      "action": "USER_LOGIN",
+      "details": "User safia@student.edu logged in",
+      "ip_address": "102.220.41.210, 172.70.108.64, 10.193.83.133",
+      "created_at": "2026-12-23 20:01:31"
     }
   ],
   "system_settings": [
