@@ -12852,6 +12852,14 @@
       "details": "User fardowsa@student.edu logged in",
       "ip_address": "102.223.190.37, 162.158.28.160, 10.193.83.133",
       "created_at": "2026-12-23 14:40:23"
+    },
+    {
+      "id": 350,
+      "user_id": 73,
+      "action": "USER_LOGIN",
+      "details": "User fardowsa@student.edu logged in",
+      "ip_address": "102.223.190.37, 172.71.147.181, 10.196.165.133",
+      "created_at": "2026-12-23 14:53:38"
     }
   ],
   "system_settings": [
