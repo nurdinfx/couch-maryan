@@ -4425,11 +4425,11 @@
       "assignment_id": 10,
       "user_id": 66,
       "submission_text": "",
-      "file_url": "/uploads/submissions/1798051488347_Skin-to-Skin_Contact_and_Breastfeeding_11_slides.pdf",
+      "file_url": "/uploads/submissions/1798051724724_Skin-to-Skin_Contact_and_Breastfeeding_11_slides.pdf",
       "file_name": "Skin-to-Skin Contact and Breastfeeding 11 slides.pdf",
       "file_size_bytes": 776167,
       "status": "submitted",
-      "submitted_at": "2026-12-23 18:44:50",
+      "submitted_at": "2026-12-23 18:48:47",
       "grade": null,
       "feedback": null,
       "graded_by": null,
@@ -13261,6 +13261,14 @@
       "details": "User fardowsa@student.edu logged in",
       "ip_address": "102.223.190.37, 172.71.146.131, 10.196.165.133",
       "created_at": "2026-12-23 18:46:16"
+    },
+    {
+      "id": 376,
+      "user_id": 66,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment CASE STUDY BEFORE EXAM (Late: true)",
+      "ip_address": "102.220.41.210, 172.70.108.31, 10.196.165.133",
+      "created_at": "2026-12-23 18:48:47"
     }
   ],
   "system_settings": [
