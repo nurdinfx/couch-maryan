@@ -4355,6 +4355,22 @@
       "graded_by": null,
       "graded_at": null,
       "is_grades_released": 1
+    },
+    {
+      "id": 55,
+      "assignment_id": 12,
+      "user_id": 76,
+      "submission_text": "",
+      "file_url": "/uploads/submissions/1798043520443_FAADUMO_HASAN_1.docx",
+      "file_name": "FAADUMO HASAN 1.docx",
+      "file_size_bytes": 37555,
+      "status": "submitted",
+      "submitted_at": "2026-12-23 16:32:01",
+      "grade": null,
+      "feedback": null,
+      "graded_by": null,
+      "graded_at": null,
+      "is_grades_released": 1
     }
   ],
   "quizzes": [
@@ -10547,7 +10563,7 @@
       "message": "Assignment \"CASE STUDY BEFORE EXAM \" has been published. Due: 2026-12-03T15:06",
       "type": "info",
       "link": "#/course/10/assignment/10",
-      "is_read": 0,
+      "is_read": 1,
       "created_at": "2026-12-02 12:07:00"
     },
     {
@@ -11007,7 +11023,7 @@
       "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
       "type": "info",
       "link": "#/course/10/assignment/12",
-      "is_read": 0,
+      "is_read": 1,
       "created_at": "2026-12-23 06:25:47"
     },
     {
@@ -13093,6 +13109,14 @@
       "details": "User fatima.hassan@student.edu logged in",
       "ip_address": "102.128.131.196, 162.159.122.70, 10.193.83.133",
       "created_at": "2026-12-23 16:25:35"
+    },
+    {
+      "id": 365,
+      "user_id": 76,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment Assignment the importance of breastfeeding & skin to skin (Late: false)",
+      "ip_address": "102.128.131.196, 172.71.146.151, 10.196.165.133",
+      "created_at": "2026-12-23 16:32:01"
     }
   ],
   "system_settings": [
