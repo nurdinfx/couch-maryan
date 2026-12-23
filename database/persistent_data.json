@@ -3685,6 +3685,22 @@
       "weight_percentage": 20,
       "created_at": "2026-12-02 14:28:53",
       "start_date": "2026-12-02T17:12"
+    },
+    {
+      "id": 12,
+      "course_id": 10,
+      "module_id": null,
+      "title": "Assignment the importance of breastfeeding & skin to skin",
+      "instructions": "PDF , source your work !",
+      "attachment_url": null,
+      "attachment_name": null,
+      "due_date": "2026-12-23T23:59",
+      "allow_late": 1,
+      "submission_type": "both",
+      "max_score": 15,
+      "weight_percentage": 20,
+      "created_at": "2026-12-23 06:25:47",
+      "start_date": "2026-12-23T09:30"
     }
   ],
   "assignment_submissions": [
@@ -10580,6 +10596,236 @@
       "link": "#/certificates",
       "is_read": 0,
       "created_at": "2026-12-05 08:27:33"
+    },
+    {
+      "id": 208,
+      "user_id": 28,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 209,
+      "user_id": 29,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 210,
+      "user_id": 30,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 211,
+      "user_id": 31,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 212,
+      "user_id": 32,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 213,
+      "user_id": 34,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 214,
+      "user_id": 35,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 215,
+      "user_id": 36,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 216,
+      "user_id": 37,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 217,
+      "user_id": 38,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 218,
+      "user_id": 39,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 219,
+      "user_id": 40,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 220,
+      "user_id": 41,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 221,
+      "user_id": 42,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 222,
+      "user_id": 43,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 223,
+      "user_id": 66,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 224,
+      "user_id": 70,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 225,
+      "user_id": 71,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 226,
+      "user_id": 72,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 227,
+      "user_id": 73,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 228,
+      "user_id": 74,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 229,
+      "user_id": 75,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 230,
+      "user_id": 76,
+      "title": "New Assignment Published",
+      "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
+      "type": "info",
+      "link": "#/course/10/assignment/12",
+      "is_read": 0,
+      "created_at": "2026-12-23 06:25:47"
     }
   ],
   "audit_logs": [
@@ -12326,6 +12572,14 @@
       "details": "User ridwan.student@guraysicid.edu logged in",
       "ip_address": "102.223.191.183, 172.71.146.17, 10.196.165.133",
       "created_at": "2026-12-22 16:06:13"
+    },
+    {
+      "id": 324,
+      "user_id": 18,
+      "action": "ASSIGNMENT_CREATED",
+      "details": "Created assignment Assignment the importance of breastfeeding & skin to skin  in course 10",
+      "ip_address": "102.223.191.239, 172.71.147.129, 10.193.83.133",
+      "created_at": "2026-12-23 06:25:47"
     }
   ],
   "system_settings": [
