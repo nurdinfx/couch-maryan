@@ -4371,6 +4371,22 @@
       "graded_by": null,
       "graded_at": null,
       "is_grades_released": 1
+    },
+    {
+      "id": 56,
+      "assignment_id": 12,
+      "user_id": 31,
+      "submission_text": "",
+      "file_url": "/uploads/submissions/1798046023467_USTAAD_MARYAM1.docx",
+      "file_name": "USTAAD MARYAM1.docx",
+      "file_size_bytes": 1464803,
+      "status": "submitted",
+      "submitted_at": "2026-12-23 17:13:45",
+      "grade": null,
+      "feedback": null,
+      "graded_by": null,
+      "graded_at": null,
+      "is_grades_released": 1
     }
   ],
   "quizzes": [
@@ -13125,6 +13141,14 @@
       "details": "User nadira@student.edu logged in",
       "ip_address": "102.220.41.194, 172.71.146.216, 10.193.83.133",
       "created_at": "2026-12-23 17:09:00"
+    },
+    {
+      "id": 367,
+      "user_id": 31,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment Assignment the importance of breastfeeding & skin to skin (Late: false)",
+      "ip_address": "102.220.41.194, 172.71.146.152, 10.196.165.133",
+      "created_at": "2026-12-23 17:13:45"
     }
   ],
   "system_settings": [
