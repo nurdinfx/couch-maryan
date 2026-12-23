@@ -12604,6 +12604,14 @@
       "details": "User sabah@student.edu logged in",
       "ip_address": "41.223.109.202, 172.71.146.139, 10.193.83.133",
       "created_at": "2026-12-23 10:35:27"
+    },
+    {
+      "id": 328,
+      "user_id": 31,
+      "action": "USER_LOGIN",
+      "details": "User nadira@student.edu logged in",
+      "ip_address": "102.223.190.43, 172.71.146.182, 10.193.83.133",
+      "created_at": "2026-12-23 10:56:34"
     }
   ],
   "system_settings": [
