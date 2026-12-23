@@ -4451,6 +4451,22 @@
       "graded_by": null,
       "graded_at": null,
       "is_grades_released": 1
+    },
+    {
+      "id": 61,
+      "assignment_id": 12,
+      "user_id": 70,
+      "submission_text": "",
+      "file_url": "/uploads/submissions/1798053605241_sundus1.docx",
+      "file_name": "sundus1.docx",
+      "file_size_bytes": 280358,
+      "status": "submitted",
+      "submitted_at": "2026-12-23 19:20:07",
+      "grade": null,
+      "feedback": null,
+      "graded_by": null,
+      "graded_at": null,
+      "is_grades_released": 1
     }
   ],
   "quizzes": [
@@ -13309,6 +13325,14 @@
       "details": "User sundus.abdi@student.edu logged in",
       "ip_address": "102.223.190.19, 172.71.147.103, 10.197.211.5",
       "created_at": "2026-12-23 19:19:10"
+    },
+    {
+      "id": 380,
+      "user_id": 70,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment Assignment the importance of breastfeeding & skin to skin (Late: false)",
+      "ip_address": "102.223.190.19, 172.71.147.97, 10.193.83.133",
+      "created_at": "2026-12-23 19:20:07"
     }
   ],
   "system_settings": [
