@@ -4403,6 +4403,22 @@
       "graded_by": null,
       "graded_at": null,
       "is_grades_released": 1
+    },
+    {
+      "id": 58,
+      "assignment_id": 12,
+      "user_id": 35,
+      "submission_text": "",
+      "file_url": "/uploads/submissions/1798050114046_Sunduz_Ali_Assignment__1_.pdf",
+      "file_name": "Sunduz Ali Assignment (1).pdf",
+      "file_size_bytes": 28119,
+      "status": "submitted",
+      "submitted_at": "2026-12-23 18:21:54",
+      "grade": null,
+      "feedback": null,
+      "graded_by": null,
+      "graded_at": null,
+      "is_grades_released": 1
     }
   ],
   "quizzes": [
@@ -10895,7 +10911,7 @@
       "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
       "type": "info",
       "link": "#/course/10/assignment/12",
-      "is_read": 0,
+      "is_read": 1,
       "created_at": "2026-12-23 06:25:47"
     },
     {
@@ -13181,6 +13197,14 @@
       "details": "User sundus@student.edu logged in",
       "ip_address": "102.223.191.198, 172.71.146.17, 10.197.211.5",
       "created_at": "2026-12-23 18:13:45"
+    },
+    {
+      "id": 370,
+      "user_id": 35,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment Assignment the importance of breastfeeding & skin to skin (Late: false)",
+      "ip_address": "102.223.191.198, 172.71.146.108, 10.193.83.133",
+      "created_at": "2026-12-23 18:21:54"
     }
   ],
   "system_settings": [
