@@ -9007,7 +9007,20 @@
     }
   ],
   "forum_replies": [],
-  "messages": [],
+  "messages": [
+    {
+      "id": 24,
+      "sender_id": 76,
+      "recipient_id": 18,
+      "content": "",
+      "is_read": 0,
+      "created_at": "2026-12-23 16:20:06",
+      "attachment_url": "/uploads/messages/1798042806407_FAADUMO_HASAN_1.docx",
+      "attachment_name": "FAADUMO HASAN 1.docx",
+      "attachment_type": "document",
+      "file_size_bytes": 37555
+    }
+  ],
   "notifications": [
     {
       "id": 24,
@@ -10978,6 +10991,16 @@
       "link": "#/course/10/assignment/12",
       "is_read": 0,
       "created_at": "2026-12-23 06:25:47"
+    },
+    {
+      "id": 231,
+      "user_id": 18,
+      "title": "New Direct Message",
+      "message": "Fatima Hassan: 📎 Sent document: FAADUMO HASAN 1.docx",
+      "type": "message",
+      "link": "#/messages",
+      "is_read": 0,
+      "created_at": "2026-12-23 16:20:06"
     }
   ],
   "audit_logs": [
@@ -13036,6 +13059,14 @@
       "details": "Submitted assignment Assignment the importance of breastfeeding & skin to skin (Late: false)",
       "ip_address": "102.223.191.174, 172.71.146.160, 10.193.83.133",
       "created_at": "2026-12-23 16:14:02"
+    },
+    {
+      "id": 363,
+      "user_id": 76,
+      "action": "USER_LOGIN",
+      "details": "User fatima.hassan@student.edu logged in",
+      "ip_address": "102.128.131.196, 172.71.147.113, 10.196.165.133",
+      "created_at": "2026-12-23 16:14:05"
     }
   ],
   "system_settings": [
