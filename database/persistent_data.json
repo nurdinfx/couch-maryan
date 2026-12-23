@@ -13365,6 +13365,14 @@
       "details": "User safia@student.edu logged in",
       "ip_address": "102.220.41.210, 172.70.108.64, 10.193.83.133",
       "created_at": "2026-12-23 20:01:31"
+    },
+    {
+      "id": 385,
+      "user_id": 32,
+      "action": "USER_LOGIN",
+      "details": "User sabrin@student.edu logged in",
+      "ip_address": "102.220.41.253, 172.71.146.131, 10.197.211.5",
+      "created_at": "2026-12-23 20:25:27"
     }
   ],
   "system_settings": [
