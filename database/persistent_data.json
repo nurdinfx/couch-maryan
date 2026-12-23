@@ -4280,6 +4280,22 @@
       "graded_by": null,
       "graded_at": null,
       "is_grades_released": 1
+    },
+    {
+      "id": 51,
+      "assignment_id": 12,
+      "user_id": 74,
+      "submission_text": "",
+      "file_url": "/uploads/submissions/1798039331891_Assignment_Skin_to_Skin_and_Breastfeeding__1_.pdf",
+      "file_name": "Assignment_Skin_to_Skin_and_Breastfeeding (1).pdf",
+      "file_size_bytes": 924413,
+      "status": "submitted",
+      "submitted_at": "2026-12-23 15:22:14",
+      "grade": null,
+      "feedback": null,
+      "graded_by": null,
+      "graded_at": null,
+      "is_grades_released": 1
     }
   ],
   "quizzes": [
@@ -10892,7 +10908,7 @@
       "message": "Assignment \"Assignment the importance of breastfeeding & skin to skin \" has been published. Due: 2026-12-23T23:59",
       "type": "info",
       "link": "#/course/10/assignment/12",
-      "is_read": 0,
+      "is_read": 1,
       "created_at": "2026-12-23 06:25:47"
     },
     {
@@ -12916,6 +12932,14 @@
       "details": "User sabah@student.edu logged in",
       "ip_address": "41.223.109.202, 172.71.146.210, 10.197.211.5",
       "created_at": "2026-12-23 15:08:16"
+    },
+    {
+      "id": 356,
+      "user_id": 74,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment Assignment the importance of breastfeeding & skin to skin (Late: false)",
+      "ip_address": "102.220.41.249, 162.159.122.70, 10.196.165.133",
+      "created_at": "2026-12-23 15:22:14"
     }
   ],
   "system_settings": [
