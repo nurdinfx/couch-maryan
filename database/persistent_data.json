@@ -4296,6 +4296,22 @@
       "graded_by": null,
       "graded_at": null,
       "is_grades_released": 1
+    },
+    {
+      "id": 52,
+      "assignment_id": 12,
+      "user_id": 42,
+      "submission_text": "",
+      "file_url": "/uploads/submissions/1798039896200_1793863604139_Action-7.pdf",
+      "file_name": "1793863604139_Action-7.pdf",
+      "file_size_bytes": 0,
+      "status": "submitted",
+      "submitted_at": "2026-12-23 15:31:36",
+      "grade": null,
+      "feedback": null,
+      "graded_by": null,
+      "graded_at": null,
+      "is_grades_released": 1
     }
   ],
   "quizzes": [
@@ -12940,6 +12956,14 @@
       "details": "Submitted assignment Assignment the importance of breastfeeding & skin to skin (Late: false)",
       "ip_address": "102.220.41.249, 162.159.122.70, 10.196.165.133",
       "created_at": "2026-12-23 15:22:14"
+    },
+    {
+      "id": 357,
+      "user_id": 42,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment Assignment the importance of breastfeeding & skin to skin (Late: false)",
+      "ip_address": "41.223.109.202, 172.71.146.160, 10.193.83.133",
+      "created_at": "2026-12-23 15:31:36"
     }
   ],
   "system_settings": [
