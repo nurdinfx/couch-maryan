@@ -4328,6 +4328,22 @@
       "graded_by": null,
       "graded_at": null,
       "is_grades_released": 1
+    },
+    {
+      "id": 54,
+      "assignment_id": 12,
+      "user_id": 30,
+      "submission_text": "",
+      "file_url": "/uploads/submissions/1798042441185_Skin_to_Skin_and_Breastfeeding.pdf_20261223_190827_0000.pdf",
+      "file_name": "Skin_to_Skin_and_Breastfeeding.pdf_20261223_190827_0000.pdf",
+      "file_size_bytes": 264398,
+      "status": "submitted",
+      "submitted_at": "2026-12-23 16:14:02",
+      "grade": null,
+      "feedback": null,
+      "graded_by": null,
+      "graded_at": null,
+      "is_grades_released": 1
     }
   ],
   "quizzes": [
@@ -13012,6 +13028,14 @@
       "details": "Submitted assignment Assignment the importance of breastfeeding & skin to skin (Late: false)",
       "ip_address": "102.220.41.216, 172.70.108.65, 10.197.211.5",
       "created_at": "2026-12-23 16:11:41"
+    },
+    {
+      "id": 362,
+      "user_id": 30,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment Assignment the importance of breastfeeding & skin to skin (Late: false)",
+      "ip_address": "102.223.191.174, 172.71.146.160, 10.193.83.133",
+      "created_at": "2026-12-23 16:14:02"
     }
   ],
   "system_settings": [
