@@ -4425,11 +4425,11 @@
       "assignment_id": 10,
       "user_id": 66,
       "submission_text": "",
-      "file_url": "/uploads/submissions/1798055466345_1798051724724_Skin-to-Skin_Contact_and_Breastfeeding_11_slides-1.pdf",
-      "file_name": "1798051724724_Skin-to-Skin_Contact_and_Breastfeeding_11_slides-1.pdf",
-      "file_size_bytes": 776167,
+      "file_url": "/uploads/submissions/1798055683572_1796213220491_Case_clinical_excercices_before_exal-5.pdf",
+      "file_name": "1796213220491_Case_clinical_excercices_before_exal-5.pdf",
+      "file_size_bytes": 120980,
       "status": "submitted",
-      "submitted_at": "2026-12-23 19:51:08",
+      "submitted_at": "2026-12-23 19:54:45",
       "grade": null,
       "feedback": null,
       "graded_by": null,
@@ -13349,6 +13349,14 @@
       "details": "Submitted assignment CASE STUDY BEFORE EXAM (Late: true)",
       "ip_address": "102.220.41.210, 172.70.108.64, 10.193.83.133",
       "created_at": "2026-12-23 19:51:08"
+    },
+    {
+      "id": 383,
+      "user_id": 66,
+      "action": "ASSIGNMENT_SUBMITTED",
+      "details": "Submitted assignment CASE STUDY BEFORE EXAM (Late: true)",
+      "ip_address": "102.220.41.210, 172.71.146.181, 10.197.211.5",
+      "created_at": "2026-12-23 19:54:45"
     }
   ],
   "system_settings": [
