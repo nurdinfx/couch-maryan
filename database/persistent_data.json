@@ -5059,13 +5059,13 @@
       "user_id": 18,
       "attempt_number": 2,
       "started_at": "2026-12-26 05:53:49",
-      "submitted_at": null,
-      "score": null,
-      "max_score": null,
-      "percentage": null,
-      "is_passed": 0,
-      "status": "in_progress",
-      "feedback": null
+      "submitted_at": "2026-12-26 06:04:04",
+      "score": 10,
+      "max_score": 10,
+      "percentage": 100,
+      "is_passed": 1,
+      "status": "completed",
+      "feedback": "Attempt completed."
     }
   ],
   "quiz_attempt_answers": [
@@ -8568,6 +8568,106 @@
       "is_auto_graded": 1,
       "graded_manually": 0,
       "feedback": "All correct selections made."
+    },
+    {
+      "id": 494,
+      "attempt_id": 52,
+      "question_id": 16,
+      "user_answer_json": "[\"c)  Mrs. C. with cervix dilated 5 cms and painful contractions every 3 minutes\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 495,
+      "attempt_id": 52,
+      "question_id": 17,
+      "user_answer_json": "[\"b) Do a Quick check, take history, conduct an abdominal examination, and conduct a vaginal examination\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 496,
+      "attempt_id": 52,
+      "question_id": 18,
+      "user_answer_json": "[\"c) Do a vaginal examination\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 497,
+      "attempt_id": 52,
+      "question_id": 19,
+      "user_answer_json": "[\"b) Check the woman’s records and ask about the history of her current pregnancy\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 498,
+      "attempt_id": 52,
+      "question_id": 20,
+      "user_answer_json": "[\"a)Calculation based on known last normal menstrual period\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 499,
+      "attempt_id": 52,
+      "question_id": 21,
+      "user_answer_json": "[\"c) 27 June\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 500,
+      "attempt_id": 52,
+      "question_id": 22,
+      "user_answer_json": "[\"b)  Drying the baby\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 501,
+      "attempt_id": 52,
+      "question_id": 23,
+      "user_answer_json": "[\"b)  As soon as possible when the baby is ready within the first hour after birth\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 502,
+      "attempt_id": 52,
+      "question_id": 24,
+      "user_answer_json": "[\"b) Begin antibiotics\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
+    },
+    {
+      "id": 503,
+      "attempt_id": 52,
+      "question_id": 25,
+      "user_answer_json": "[\"b) Encourage the woman to push in the position of her choice when she has the urge to push.\"]",
+      "awarded_points": 1,
+      "is_auto_graded": 1,
+      "graded_manually": 0,
+      "feedback": "All correct selections made."
     }
   ],
   "attendance_sessions": [],
@@ -9069,6 +9169,13 @@
       "user_id": 76,
       "course_id": 10,
       "awarded_at": "2026-12-23 16:29:34"
+    },
+    {
+      "id": 196,
+      "badge_id": 2,
+      "user_id": 18,
+      "course_id": 10,
+      "awarded_at": "2026-12-26 06:04:04"
     }
   ],
   "certificates": [
@@ -13427,6 +13534,14 @@
       "details": "User maryan@guraysicid.edu logged in",
       "ip_address": "102.220.41.233, 162.159.122.70, 10.196.165.133",
       "created_at": "2026-12-26 05:53:04"
+    },
+    {
+      "id": 389,
+      "user_id": 18,
+      "action": "QUIZ_SUBMITTED",
+      "details": "Submitted attempt #2 for quiz Quizz practice: 10/10 (100%)",
+      "ip_address": "102.220.41.233, 172.71.147.103, 10.193.83.133",
+      "created_at": "2026-12-26 06:04:04"
     }
   ],
   "system_settings": [
