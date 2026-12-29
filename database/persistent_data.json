@@ -5080,6 +5080,20 @@
       "is_passed": 1,
       "status": "completed",
       "feedback": "Attempt completed."
+    },
+    {
+      "id": 54,
+      "quiz_id": 7,
+      "user_id": 18,
+      "attempt_number": 4,
+      "started_at": "2026-12-29 06:56:13",
+      "submitted_at": null,
+      "score": null,
+      "max_score": null,
+      "percentage": null,
+      "is_passed": 0,
+      "status": "in_progress",
+      "feedback": null
     }
   ],
   "quiz_attempt_answers": [
