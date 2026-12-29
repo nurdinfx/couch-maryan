@@ -13820,6 +13820,14 @@
       "details": "Submitted attempt #3 for quiz Quizz practice: 6/10 (60%)",
       "ip_address": "102.223.190.50, 172.71.150.43, 10.196.165.133",
       "created_at": "2026-12-29 06:49:48"
+    },
+    {
+      "id": 398,
+      "user_id": 18,
+      "action": "USER_LOGIN",
+      "details": "User maryan@guraysicid.edu logged in",
+      "ip_address": "102.223.190.28, 172.71.146.131, 10.197.211.5",
+      "created_at": "2026-12-29 06:52:24"
     }
   ],
   "system_settings": [
