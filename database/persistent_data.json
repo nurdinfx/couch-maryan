@@ -14406,6 +14406,14 @@
       "details": "User aasia@student.edu logged in",
       "ip_address": "102.223.191.205, 172.68.234.145, 10.193.83.133",
       "created_at": "2026-12-30 16:26:27"
+    },
+    {
+      "id": 407,
+      "user_id": 56,
+      "action": "USER_LOGIN",
+      "details": "User hinda@student.edu logged in",
+      "ip_address": "102.223.190.28, 172.68.175.121, 10.193.83.133",
+      "created_at": "2026-12-30 17:48:12"
     }
   ],
   "system_settings": [
