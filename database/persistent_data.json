@@ -14525,6 +14525,14 @@
       "details": "User salmo@student.edu logged in",
       "ip_address": "102.220.41.253, 172.71.146.151, 10.197.211.5",
       "created_at": "2027-01-01 14:29:11"
+    },
+    {
+      "id": 411,
+      "user_id": 22,
+      "action": "USER_LOGIN",
+      "details": "User admin@faculty.edu logged in",
+      "ip_address": "102.128.132.12, 172.71.146.151, 10.197.211.5",
+      "created_at": "2027-01-02 04:43:42"
     }
   ],
   "system_settings": [
